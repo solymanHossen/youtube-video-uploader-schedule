@@ -1,0 +1,32 @@
+# Large Media & Episode Contents
+content/
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.mp3
+*.png
+*.jpg
+*.jpeg
+*.webp
+
+# Security & Secrets (Never commit OAuth tokens or client secrets)
+token.json
+client_secret.json
+
+# Python environment & cache
+.venv/
+venv/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# System & IDE files
+.DS_Store
+.idea/
+.vscode/
+*.log
+.env
