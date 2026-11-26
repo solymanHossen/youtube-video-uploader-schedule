@@ -53,76 +53,13 @@
     "uploadedAt": "2026-11-14T16:44:18.786771",
     "url": "https://youtu.be/7PoM8aMfZQw"
   },
-  "Episode_7": {
-    "videoId": "xpmgHTcGkkw",
-    "title": "Daily English Conversation Practice: Career, Job Interviews & Workplace English | Speak Confidently",
-    "scheduledPublishAt": "2026-11-20T14:00:00Z",
-    "localScheduledTime": "2026-11-20 08:00 PM +06",
-    "status": "SCHEDULED",
-    "uploadedAt": "2026-11-14T17:07:47.549485",
-    "url": "https://youtu.be/xpmgHTcGkkw"
-  },
-  "Episode_8": {
-    "videoId": "SOKCDbOn-2Q",
-    "title": "Daily English Conversation Practice: Daily Routine & Everyday Conversations | Speak Confidently",
-    "scheduledPublishAt": "2026-11-21T14:00:00Z",
-    "localScheduledTime": "2026-11-21 08:00 PM +06",
-    "status": "SCHEDULED",
-    "uploadedAt": "2026-11-14T17:12:44.487774",
-    "url": "https://youtu.be/SOKCDbOn-2Q"
-  },
-  "Episode_9": {
-    "videoId": "mXd06yG4OZE",
-    "title": "Daily English Conversation Practice: Dreams, Goals & Personal Development | Speak English Naturally",
-    "scheduledPublishAt": "2026-11-22T14:00:00Z",
-    "localScheduledTime": "2026-11-22 08:00 PM +06",
-    "status": "SCHEDULED",
-    "uploadedAt": "2026-11-14T17:13:32.018516",
-    "url": "https://youtu.be/mXd06yG4OZE"
-  },
-  "Episode_10": {
-    "videoId": "iaBgbASjqFI",
-    "title": "Daily English Conversation Practice: Technology, AI & The Future of Life | Speak English Naturally",
-    "scheduledPublishAt": "2026-11-23T14:00:00Z",
-    "localScheduledTime": "2026-11-23 08:00 PM +06",
-    "status": "SCHEDULED",
-    "uploadedAt": "2026-11-14T17:14:43.662365",
-    "url": "https://youtu.be/iaBgbASjqFI"
-  },
-  "Episode_11": {
-    "videoId": "EhLA8_ng6Fc",
-    "title": "Daily English Conversation Practice: Food, Cooking & Culinary Traditions | Speak English Naturally",
-    "scheduledPublishAt": "2026-11-24T14:00:00Z",
-    "localScheduledTime": "2026-11-24 08:00 PM +06",
-    "status": "SCHEDULED",
-    "uploadedAt": "2026-11-14T17:15:29.169302",
-    "url": "https://youtu.be/EhLA8_ng6Fc"
-  },
-  "Episode_12": {
-    "videoId": "wSFYO702ZEM",
-    "title": "Daily English Conversation Practice: Health, Fitness & Longevity | Speak English Naturally",
-    "scheduledPublishAt": "2026-11-25T14:00:00Z",
-    "localScheduledTime": "2026-11-25 08:00 PM +06",
-    "status": "SCHEDULED",
-    "uploadedAt": "2026-11-14T17:16:25.324451",
-    "url": "https://youtu.be/wSFYO702ZEM"
-  },
-  "Episode_13": {
-    "videoId": "6pxrB6gujuY",
-    "title": "Daily English Conversation Practice: Time Management, Focus & Productivity | Speak English Naturally",
-    "scheduledPublishAt": "2026-11-26T14:00:00Z",
-    "localScheduledTime": "2026-11-26 08:00 PM +06",
-    "status": "SCHEDULED",
-    "uploadedAt": "2026-11-14T17:17:13.642268",
-    "url": "https://youtu.be/6pxrB6gujuY"
-  },
   "Episode_14": {
     "videoId": "ViAfjrnrasM",
     "title": "Daily English Conversation Practice: Culture, Traditions & Global Festivities | Speak Confidently",
     "scheduledPublishAt": "2026-11-27T14:00:00Z",
     "localScheduledTime": "2026-11-27 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-14T17:18:40.986374",
+    "verifiedLive": true,
     "url": "https://youtu.be/ViAfjrnrasM"
   },
   "Episode_15": {
@@ -131,7 +68,7 @@
     "scheduledPublishAt": "2026-11-28T14:00:00Z",
     "localScheduledTime": "2026-11-28 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-14T17:19:34.216204",
+    "verifiedLive": true,
     "url": "https://youtu.be/TYfEE-Eulbo"
   },
   "Episode_16": {
@@ -140,7 +77,7 @@
     "scheduledPublishAt": "2026-11-29T14:00:00Z",
     "localScheduledTime": "2026-11-29 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-14T17:29:55.045270",
+    "verifiedLive": true,
     "url": "https://youtu.be/AahSl2fbPbg"
   },
   "Episode_17": {
@@ -149,7 +86,7 @@
     "scheduledPublishAt": "2026-11-30T14:00:00Z",
     "localScheduledTime": "2026-11-30 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-14T17:30:51.301618",
+    "verifiedLive": true,
     "url": "https://youtu.be/YlWbVuBuXZg"
   },
   "Episode_18": {
@@ -158,7 +95,7 @@
     "scheduledPublishAt": "2026-12-01T14:00:00Z",
     "localScheduledTime": "2026-12-01 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-14T17:31:40.558515",
+    "verifiedLive": true,
     "url": "https://youtu.be/MPm2nyk4Lug"
   },
   "Episode_19": {
@@ -167,7 +104,7 @@
     "scheduledPublishAt": "2026-12-02T14:00:00Z",
     "localScheduledTime": "2026-12-02 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-14T17:32:25.205588",
+    "verifiedLive": true,
     "url": "https://youtu.be/hP8xiO0OF7c"
   },
   "Episode_20": {
@@ -176,7 +113,7 @@
     "scheduledPublishAt": "2026-12-03T14:00:00Z",
     "localScheduledTime": "2026-12-03 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-14T17:33:12.618841",
+    "verifiedLive": true,
     "url": "https://youtu.be/V5Jq7IfHToU"
   },
   "Episode_21": {
@@ -185,7 +122,7 @@
     "scheduledPublishAt": "2026-12-04T14:00:00Z",
     "localScheduledTime": "2026-12-04 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-14T17:34:03.557928",
+    "verifiedLive": true,
     "url": "https://youtu.be/CKSBuqocXIk"
   },
   "Episode_22": {
@@ -194,7 +131,7 @@
     "scheduledPublishAt": "2026-12-05T14:00:00Z",
     "localScheduledTime": "2026-12-05 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-14T17:34:54.130058",
+    "verifiedLive": true,
     "url": "https://youtu.be/lXOqgMU9-xg"
   },
   "Episode_23": {
@@ -203,7 +140,7 @@
     "scheduledPublishAt": "2026-12-06T14:00:00Z",
     "localScheduledTime": "2026-12-06 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-14T17:35:55.232506",
+    "verifiedLive": true,
     "url": "https://youtu.be/5sxgXQkO0LA"
   },
   "Episode_24": {
@@ -212,7 +149,7 @@
     "scheduledPublishAt": "2026-12-07T14:00:00Z",
     "localScheduledTime": "2026-12-07 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-14T17:36:51.153388",
+    "verifiedLive": true,
     "url": "https://youtu.be/xUcZbb5q6xs"
   },
   "Episode_25": {
@@ -221,7 +158,7 @@
     "scheduledPublishAt": "2026-12-08T14:00:00Z",
     "localScheduledTime": "2026-12-08 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-14T17:37:38.678865",
+    "verifiedLive": true,
     "url": "https://youtu.be/e-WG9pqNLsc"
   },
   "Episode_26": {
@@ -230,7 +167,7 @@
     "scheduledPublishAt": "2026-12-09T14:00:00Z",
     "localScheduledTime": "2026-12-09 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-14T17:38:29.781899",
+    "verifiedLive": true,
     "url": "https://youtu.be/O47HtbqXMdw"
   },
   "Episode_27": {
@@ -239,7 +176,7 @@
     "scheduledPublishAt": "2026-12-10T14:00:00Z",
     "localScheduledTime": "2026-12-10 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-14T17:40:42.809573",
+    "verifiedLive": true,
     "url": "https://youtu.be/xarJjaR5J98"
   },
   "Episode_28": {
@@ -248,7 +185,7 @@
     "scheduledPublishAt": "2026-12-11T14:00:00Z",
     "localScheduledTime": "2026-12-11 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-14T17:42:12.894265",
+    "verifiedLive": true,
     "url": "https://youtu.be/tfwmVh3k_xw"
   },
   "Episode_29": {
@@ -257,7 +194,7 @@
     "scheduledPublishAt": "2026-12-12T14:00:00Z",
     "localScheduledTime": "2026-12-12 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-14T17:43:49.969848",
+    "verifiedLive": true,
     "url": "https://youtu.be/N9C_wb7735s"
   },
   "Episode_30": {
@@ -266,7 +203,7 @@
     "scheduledPublishAt": "2026-12-13T14:00:00Z",
     "localScheduledTime": "2026-12-13 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-14T17:45:01.454643",
+    "verifiedLive": true,
     "url": "https://youtu.be/FG-lXC0HIx8"
   },
   "Episode_31": {
@@ -275,7 +212,7 @@
     "scheduledPublishAt": "2026-12-14T14:00:00Z",
     "localScheduledTime": "2026-12-14 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-14T17:46:45.795450",
+    "verifiedLive": true,
     "url": "https://youtu.be/AKMJ_NjUyEI"
   },
   "Episode_32": {
@@ -284,7 +221,7 @@
     "scheduledPublishAt": "2026-12-15T14:00:00Z",
     "localScheduledTime": "2026-12-15 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-14T17:47:49.918673",
+    "verifiedLive": true,
     "url": "https://youtu.be/0rwGMrbP798"
   },
   "Episode_33": {
@@ -293,7 +230,7 @@
     "scheduledPublishAt": "2026-12-16T14:00:00Z",
     "localScheduledTime": "2026-12-16 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-14T17:49:19.606711",
+    "verifiedLive": true,
     "url": "https://youtu.be/itcHdIa5-J4"
   },
   "Episode_34": {
@@ -302,7 +239,7 @@
     "scheduledPublishAt": "2026-12-17T14:00:00Z",
     "localScheduledTime": "2026-12-17 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-14T17:50:31.386114",
+    "verifiedLive": true,
     "url": "https://youtu.be/NKiqKcmzIQ0"
   },
   "Episode_35": {
@@ -311,7 +248,7 @@
     "scheduledPublishAt": "2026-12-18T14:00:00Z",
     "localScheduledTime": "2026-12-18 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-14T17:51:43.400396",
+    "verifiedLive": true,
     "url": "https://youtu.be/-MPhY9SZ7IY"
   },
   "Episode_36": {
@@ -320,7 +257,7 @@
     "scheduledPublishAt": "2026-12-19T14:00:00Z",
     "localScheduledTime": "2026-12-19 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-14T17:53:20.553531",
+    "verifiedLive": true,
     "url": "https://youtu.be/jXTjfeVnJ44"
   },
   "Episode_37": {
@@ -329,7 +266,7 @@
     "scheduledPublishAt": "2026-12-20T14:00:00Z",
     "localScheduledTime": "2026-12-20 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-14T17:54:21.072499",
+    "verifiedLive": true,
     "url": "https://youtu.be/bU9arhFCfO0"
   },
   "Episode_38": {
@@ -338,7 +275,7 @@
     "scheduledPublishAt": "2026-12-21T14:00:00Z",
     "localScheduledTime": "2026-12-21 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-14T17:55:20.565142",
+    "verifiedLive": true,
     "url": "https://youtu.be/6cJxwoGRhWg"
   },
   "Episode_39": {
@@ -347,7 +284,7 @@
     "scheduledPublishAt": "2026-12-22T14:00:00Z",
     "localScheduledTime": "2026-12-22 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-14T17:56:29.865166",
+    "verifiedLive": true,
     "url": "https://youtu.be/vGaqgcgI3gU"
   },
   "Episode_40": {
@@ -356,7 +293,7 @@
     "scheduledPublishAt": "2026-12-23T14:00:00Z",
     "localScheduledTime": "2026-12-23 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-14T17:57:29.592071",
+    "verifiedLive": true,
     "url": "https://youtu.be/ERsU4h39aUo"
   },
   "Episode_41": {
@@ -365,7 +302,7 @@
     "scheduledPublishAt": "2026-12-24T14:00:00Z",
     "localScheduledTime": "2026-12-24 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-14T17:58:23.660356",
+    "verifiedLive": true,
     "url": "https://youtu.be/bD-PUeI8oJI"
   },
   "Episode_42": {
@@ -374,7 +311,7 @@
     "scheduledPublishAt": "2026-12-25T14:00:00Z",
     "localScheduledTime": "2026-12-25 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-14T17:59:15.885279",
+    "verifiedLive": true,
     "url": "https://youtu.be/cmm66RHqBYQ"
   },
   "Episode_43": {
@@ -383,7 +320,7 @@
     "scheduledPublishAt": "2026-12-26T14:00:00Z",
     "localScheduledTime": "2026-12-26 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-14T18:00:09.948786",
+    "verifiedLive": true,
     "url": "https://youtu.be/VGmS5M4Ey1w"
   },
   "Episode_44": {
@@ -392,7 +329,7 @@
     "scheduledPublishAt": "2026-12-27T14:00:00Z",
     "localScheduledTime": "2026-12-27 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-14T18:01:01.177113",
+    "verifiedLive": true,
     "url": "https://youtu.be/rbKdNSf6-i0"
   },
   "Episode_45": {
@@ -401,7 +338,7 @@
     "scheduledPublishAt": "2026-12-28T14:00:00Z",
     "localScheduledTime": "2026-12-28 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-14T18:01:55.801705",
+    "verifiedLive": true,
     "url": "https://youtu.be/_lNRGgW71cc"
   },
   "Episode_46": {
@@ -410,7 +347,7 @@
     "scheduledPublishAt": "2026-12-29T14:00:00Z",
     "localScheduledTime": "2026-12-29 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-14T18:02:49.884228",
+    "verifiedLive": true,
     "url": "https://youtu.be/ti2X-U_isjs"
   },
   "Episode_47": {
@@ -419,7 +356,7 @@
     "scheduledPublishAt": "2026-12-30T14:00:00Z",
     "localScheduledTime": "2026-12-30 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-14T18:03:47.581095",
+    "verifiedLive": true,
     "url": "https://youtu.be/7PZ7qo2SoSM"
   },
   "Episode_48": {
@@ -428,7 +365,7 @@
     "scheduledPublishAt": "2026-12-31T14:00:00Z",
     "localScheduledTime": "2026-12-31 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-14T18:04:46.355855",
+    "verifiedLive": true,
     "url": "https://youtu.be/ONb6J8tKeT4"
   },
   "Episode_49": {
@@ -437,7 +374,7 @@
     "scheduledPublishAt": "2027-01-01T14:00:00Z",
     "localScheduledTime": "2027-01-01 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-14T18:05:39.784621",
+    "verifiedLive": true,
     "url": "https://youtu.be/bJwL1UhwpPA"
   },
   "Episode_50": {
@@ -446,7 +383,7 @@
     "scheduledPublishAt": "2027-01-02T14:00:00Z",
     "localScheduledTime": "2027-01-02 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-14T18:06:31.160334",
+    "verifiedLive": true,
     "url": "https://youtu.be/EE0kykpIM_o"
   },
   "Episode_51": {
@@ -455,7 +392,7 @@
     "scheduledPublishAt": "2027-01-03T14:00:00Z",
     "localScheduledTime": "2027-01-03 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-14T18:07:23.434689",
+    "verifiedLive": true,
     "url": "https://youtu.be/gwqz4iGhzAw"
   },
   "Episode_52": {
@@ -464,7 +401,7 @@
     "scheduledPublishAt": "2027-01-04T14:00:00Z",
     "localScheduledTime": "2027-01-04 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-14T18:08:17.507850",
+    "verifiedLive": true,
     "url": "https://youtu.be/1VocMhChVYI"
   },
   "Episode_53": {
@@ -473,7 +410,7 @@
     "scheduledPublishAt": "2027-01-05T14:00:00Z",
     "localScheduledTime": "2027-01-05 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-14T18:09:11.511521",
+    "verifiedLive": true,
     "url": "https://youtu.be/VX1jP7Jn3hQ"
   },
   "Episode_54": {
@@ -482,7 +419,7 @@
     "scheduledPublishAt": "2027-01-06T14:00:00Z",
     "localScheduledTime": "2027-01-06 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-14T18:10:07.022402",
+    "verifiedLive": true,
     "url": "https://youtu.be/TPRp0kW6FF8"
   },
   "Episode_55": {
@@ -491,7 +428,7 @@
     "scheduledPublishAt": "2027-01-07T14:00:00Z",
     "localScheduledTime": "2027-01-07 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-14T18:11:02.805314",
+    "verifiedLive": true,
     "url": "https://youtu.be/g3tBVFTkBBs"
   },
   "Episode_56": {
@@ -500,7 +437,7 @@
     "scheduledPublishAt": "2027-01-08T14:00:00Z",
     "localScheduledTime": "2027-01-08 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-14T18:11:54.939297",
+    "verifiedLive": true,
     "url": "https://youtu.be/oNdkOxCeAXM"
   },
   "Episode_57": {
@@ -509,7 +446,7 @@
     "scheduledPublishAt": "2027-01-09T14:00:00Z",
     "localScheduledTime": "2027-01-09 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-14T18:12:47.572607",
+    "verifiedLive": true,
     "url": "https://youtu.be/qpq04BpHRcU"
   },
   "Episode_58": {
@@ -518,7 +455,7 @@
     "scheduledPublishAt": "2027-01-10T14:00:00Z",
     "localScheduledTime": "2027-01-10 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-14T18:13:40.723722",
+    "verifiedLive": true,
     "url": "https://youtu.be/sn0IOglKPag"
   },
   "Episode_59": {
@@ -527,7 +464,7 @@
     "scheduledPublishAt": "2027-01-11T14:00:00Z",
     "localScheduledTime": "2027-01-11 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-14T18:14:33.814749",
+    "verifiedLive": true,
     "url": "https://youtu.be/VBMJa93qaQc"
   },
   "Episode_60": {
@@ -536,7 +473,7 @@
     "scheduledPublishAt": "2027-01-12T14:00:00Z",
     "localScheduledTime": "2027-01-12 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-14T18:15:30.105759",
+    "verifiedLive": true,
     "url": "https://youtu.be/8WXN5qHxcRI"
   },
   "Episode_61": {
@@ -545,7 +482,7 @@
     "scheduledPublishAt": "2027-01-13T14:00:00Z",
     "localScheduledTime": "2027-01-13 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-14T18:16:24.277052",
+    "verifiedLive": true,
     "url": "https://youtu.be/Lpy40pesKBo"
   },
   "Episode_62": {
@@ -554,7 +491,7 @@
     "scheduledPublishAt": "2027-01-14T14:00:00Z",
     "localScheduledTime": "2027-01-14 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-14T18:17:20.630873",
+    "verifiedLive": true,
     "url": "https://youtu.be/Bgnghq_4U04"
   },
   "Episode_63": {
@@ -563,7 +500,7 @@
     "scheduledPublishAt": "2027-01-15T14:00:00Z",
     "localScheduledTime": "2027-01-15 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-14T18:18:14.461386",
+    "verifiedLive": true,
     "url": "https://youtu.be/Oa1Id4nc9Eg"
   },
   "Episode_64": {
@@ -572,7 +509,7 @@
     "scheduledPublishAt": "2027-01-16T14:00:00Z",
     "localScheduledTime": "2027-01-16 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-14T18:19:14.780289",
+    "verifiedLive": true,
     "url": "https://youtu.be/HKLZiKRYnLU"
   },
   "Episode_65": {
@@ -581,7 +518,7 @@
     "scheduledPublishAt": "2027-01-17T14:00:00Z",
     "localScheduledTime": "2027-01-17 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-14T18:20:09.725697",
+    "verifiedLive": true,
     "url": "https://youtu.be/W_dCzkwzLfQ"
   },
   "Episode_66": {
@@ -590,7 +527,7 @@
     "scheduledPublishAt": "2027-01-18T14:00:00Z",
     "localScheduledTime": "2027-01-18 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-14T18:21:17.208163",
+    "verifiedLive": true,
     "url": "https://youtu.be/OBq2JLlLeE0"
   },
   "Episode_67": {
@@ -599,7 +536,7 @@
     "scheduledPublishAt": "2027-01-19T14:00:00Z",
     "localScheduledTime": "2027-01-19 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-14T18:22:15.882380",
+    "verifiedLive": true,
     "url": "https://youtu.be/hnQOEn5RYk0"
   },
   "Episode_68": {
@@ -608,7 +545,7 @@
     "scheduledPublishAt": "2027-01-20T14:00:00Z",
     "localScheduledTime": "2027-01-20 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-14T18:23:32.784453",
+    "verifiedLive": true,
     "url": "https://youtu.be/mwnj4uwlM6I"
   },
   "Episode_69": {
@@ -617,7 +554,7 @@
     "scheduledPublishAt": "2027-01-21T14:00:00Z",
     "localScheduledTime": "2027-01-21 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-14T18:24:24.700200",
+    "verifiedLive": true,
     "url": "https://youtu.be/QAl1WVCQuxg"
   },
   "Episode_70": {
@@ -626,7 +563,763 @@
     "scheduledPublishAt": "2027-01-22T14:00:00Z",
     "localScheduledTime": "2027-01-22 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-14T18:26:02.375250",
+    "verifiedLive": true,
     "url": "https://youtu.be/R9JqQ40mGnU"
+  },
+  "Episode_71": {
+    "videoId": "nba2TlmcdGQ",
+    "title": "Daily English Conversation Practice: The Art of Focus and Deep Immersion | Speak English Naturally",
+    "scheduledPublishAt": "2027-01-23T14:00:00Z",
+    "localScheduledTime": "2027-01-23 08:00 PM +06",
+    "status": "SCHEDULED",
+    "verifiedLive": true,
+    "url": "https://youtu.be/nba2TlmcdGQ"
+  },
+  "Episode_72": {
+    "videoId": "K4KJgeO0VEE",
+    "title": "Daily English Conversation Practice: The Psychology of Confident Communication | Speak Confidently",
+    "scheduledPublishAt": "2027-01-24T14:00:00Z",
+    "localScheduledTime": "2027-01-24 08:00 PM +06",
+    "status": "SCHEDULED",
+    "verifiedLive": true,
+    "url": "https://youtu.be/K4KJgeO0VEE"
+  },
+  "Episode_73": {
+    "videoId": "IrzxnLZ4M4g",
+    "title": "Daily English Conversation Practice: Lifelong Learning & Intellectual Agility | Speak Confidently",
+    "scheduledPublishAt": "2027-01-25T14:00:00Z",
+    "localScheduledTime": "2027-01-25 08:00 PM +06",
+    "status": "SCHEDULED",
+    "verifiedLive": true,
+    "url": "https://youtu.be/IrzxnLZ4M4g"
+  },
+  "Episode_74": {
+    "videoId": "X0nYDYyqs7c",
+    "title": "Daily English Conversation Practice: The Art of Strategic Empathy | Speak English Naturally",
+    "scheduledPublishAt": "2027-01-26T14:00:00Z",
+    "localScheduledTime": "2027-01-26 08:00 PM +06",
+    "status": "SCHEDULED",
+    "verifiedLive": true,
+    "url": "https://youtu.be/X0nYDYyqs7c"
+  },
+  "Episode_75": {
+    "videoId": "SyB_Huo3YxI",
+    "title": "Daily English Conversation Practice: The Psychology of Environmental Mastery | Speak Confidently",
+    "scheduledPublishAt": "2027-01-27T14:00:00Z",
+    "localScheduledTime": "2027-01-27 08:00 PM +06",
+    "status": "SCHEDULED",
+    "verifiedLive": true,
+    "url": "https://youtu.be/SyB_Huo3YxI"
+  },
+  "Episode_76": {
+    "videoId": "KyxAgs6IC8A",
+    "title": "Daily English Conversation Practice: Science Of Effective Decision Making Clarity | Speak Confidentl",
+    "scheduledPublishAt": "2027-01-28T14:00:00Z",
+    "localScheduledTime": "2027-01-28 08:00 PM +06",
+    "status": "SCHEDULED",
+    "verifiedLive": true,
+    "url": "https://youtu.be/KyxAgs6IC8A"
+  },
+  "Episode_77": {
+    "videoId": "DMEi7O3SsDs",
+    "title": "Daily English Conversation Practice: The Power of Authentic Networking | Speak English Naturally",
+    "scheduledPublishAt": "2027-01-29T14:00:00Z",
+    "localScheduledTime": "2027-01-29 08:00 PM +06",
+    "status": "SCHEDULED",
+    "verifiedLive": true,
+    "url": "https://youtu.be/DMEi7O3SsDs"
+  },
+  "Episode_78": {
+    "videoId": "ybeyFaU9wcI",
+    "title": "Daily English Conversation Practice: Unlocking Creative Genius | Speak English Naturally",
+    "scheduledPublishAt": "2027-01-30T14:00:00Z",
+    "localScheduledTime": "2027-01-30 08:00 PM +06",
+    "status": "SCHEDULED",
+    "verifiedLive": true,
+    "url": "https://youtu.be/ybeyFaU9wcI"
+  },
+  "Episode_7": {
+    "videoId": "q1b3pc4oaMk",
+    "title": "Daily English Conversation Practice: Career, Job Interviews & Workplace English | Speak Confidently",
+    "scheduledPublishAt": "2026-11-20T14:00:00Z",
+    "localScheduledTime": "2026-11-20 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-26T23:12:36.952112",
+    "url": "https://youtu.be/q1b3pc4oaMk"
+  },
+  "Episode_8": {
+    "videoId": "3f9sVrU8wWY",
+    "title": "Daily English Conversation Practice: Daily Routine & Everyday Conversations | Speak Confidently",
+    "scheduledPublishAt": "2026-11-21T14:00:00Z",
+    "localScheduledTime": "2026-11-21 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-26T23:22:07.127262",
+    "url": "https://youtu.be/3f9sVrU8wWY"
+  },
+  "Episode_9": {
+    "videoId": "AmVy9PYXlgw",
+    "title": "Daily English Conversation Practice: Dreams, Goals & Personal Development | Speak English Naturally",
+    "scheduledPublishAt": "2026-11-22T14:00:00Z",
+    "localScheduledTime": "2026-11-22 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-26T23:24:16.345828",
+    "url": "https://youtu.be/AmVy9PYXlgw"
+  },
+  "Episode_10": {
+    "videoId": "M-C1oepyCI0",
+    "title": "Daily English Conversation Practice: Technology, AI & The Future of Life | Speak English Naturally",
+    "scheduledPublishAt": "2026-11-23T14:00:00Z",
+    "localScheduledTime": "2026-11-23 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-26T23:27:54.916183",
+    "url": "https://youtu.be/M-C1oepyCI0"
+  },
+  "Episode_11": {
+    "videoId": "xvlltKRNb9k",
+    "title": "Daily English Conversation Practice: Food, Cooking & Culinary Traditions | Speak English Naturally",
+    "scheduledPublishAt": "2026-11-24T14:00:00Z",
+    "localScheduledTime": "2026-11-24 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-26T23:30:10.198431",
+    "url": "https://youtu.be/xvlltKRNb9k"
+  },
+  "Episode_12": {
+    "videoId": "VPzQpylKlPo",
+    "title": "Daily English Conversation Practice: Health, Fitness & Longevity | Speak English Naturally",
+    "scheduledPublishAt": "2026-11-25T14:00:00Z",
+    "localScheduledTime": "2026-11-25 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-26T23:32:50.958026",
+    "url": "https://youtu.be/VPzQpylKlPo"
+  },
+  "Episode_13": {
+    "videoId": "XZBRvnmNKkk",
+    "title": "Daily English Conversation Practice: Time Management, Focus & Productivity | Speak English Naturally",
+    "scheduledPublishAt": "2026-11-26T14:00:00Z",
+    "localScheduledTime": "2026-11-26 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-26T23:34:58.868768",
+    "url": "https://youtu.be/XZBRvnmNKkk"
+  },
+  "Episode_79": {
+    "videoId": "0iYWkZAudVo",
+    "title": "Daily English Conversation Practice: Navigating High-Stakes Career Pivots | Speak English Naturally",
+    "scheduledPublishAt": "2027-01-31T14:00:00Z",
+    "localScheduledTime": "2027-01-31 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-26T23:37:19.327435",
+    "url": "https://youtu.be/0iYWkZAudVo"
+  },
+  "Episode_80": {
+    "videoId": "Ha7PHzfRtpw",
+    "title": "Daily English Conversation Practice: The Stoic Art of Daily Equanimity | Speak English Naturally",
+    "scheduledPublishAt": "2027-02-01T14:00:00Z",
+    "localScheduledTime": "2027-02-01 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-26T23:40:01.558587",
+    "url": "https://youtu.be/Ha7PHzfRtpw"
+  },
+  "Episode_81": {
+    "videoId": "DyrJNtX3k0s",
+    "title": "Daily English Conversation Practice: The Architecture of Charismatic Presence | Speak Confidently",
+    "scheduledPublishAt": "2027-02-02T14:00:00Z",
+    "localScheduledTime": "2027-02-02 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-26T23:42:45.662972",
+    "url": "https://youtu.be/DyrJNtX3k0s"
+  },
+  "Episode_82": {
+    "videoId": "duC1BsPG0n8",
+    "title": "Daily English Conversation Practice: Financial Mindfulness | Speak English Naturally",
+    "scheduledPublishAt": "2027-02-03T14:00:00Z",
+    "localScheduledTime": "2027-02-03 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-26T23:45:53.116352",
+    "url": "https://youtu.be/duC1BsPG0n8"
+  },
+  "Episode_83": {
+    "videoId": "AWYqn4Qh8UA",
+    "title": "Daily English Conversation Practice: The Modern Polymath | Speak English Naturally",
+    "scheduledPublishAt": "2027-02-04T14:00:00Z",
+    "localScheduledTime": "2027-02-04 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-26T23:50:08.604883",
+    "url": "https://youtu.be/AWYqn4Qh8UA"
+  },
+  "Episode_84": {
+    "videoId": "UgUuFtboPbM",
+    "title": "Daily English Conversation Practice: The Psychology of First Impressions | Speak English Naturally",
+    "scheduledPublishAt": "2027-02-05T14:00:00Z",
+    "localScheduledTime": "2027-02-05 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-26T23:56:03.454617",
+    "url": "https://youtu.be/UgUuFtboPbM"
+  },
+  "Episode_85": {
+    "videoId": "RTe4n9Ahnxg",
+    "title": "Daily English Conversation Practice: Mastering High-Stakes Conversations | Speak English Naturally",
+    "scheduledPublishAt": "2027-02-06T14:00:00Z",
+    "localScheduledTime": "2027-02-06 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-27T00:03:01.414152",
+    "url": "https://youtu.be/RTe4n9Ahnxg"
+  },
+  "Episode_86": {
+    "videoId": "SBT6alghLZg",
+    "title": "Daily English Conversation Practice: Digital Minimalism | Speak English Naturally",
+    "scheduledPublishAt": "2027-02-07T14:00:00Z",
+    "localScheduledTime": "2027-02-07 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-27T00:05:30.157578",
+    "url": "https://youtu.be/SBT6alghLZg"
+  },
+  "Episode_87": {
+    "videoId": "9nypP3PDoKk",
+    "title": "Daily English Conversation Practice: The Stoic Art of the Inner Citadel | Speak English Naturally",
+    "scheduledPublishAt": "2027-02-08T14:00:00Z",
+    "localScheduledTime": "2027-02-08 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-27T00:07:43.013385",
+    "url": "https://youtu.be/9nypP3PDoKk"
+  },
+  "Episode_88": {
+    "videoId": "t2EEtiWZkz8",
+    "title": "Daily English Conversation Practice: The Science of Deep Motivation | Speak English Naturally",
+    "scheduledPublishAt": "2027-02-09T14:00:00Z",
+    "localScheduledTime": "2027-02-09 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-27T00:10:00.031433",
+    "url": "https://youtu.be/t2EEtiWZkz8"
+  },
+  "Episode_89": {
+    "videoId": "UmSgxNiQQkc",
+    "title": "Daily English Conversation Practice: Navigating High-Stakes Negotiations | Speak English Naturally",
+    "scheduledPublishAt": "2027-02-10T14:00:00Z",
+    "localScheduledTime": "2027-02-10 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-27T00:12:07.007073",
+    "url": "https://youtu.be/UmSgxNiQQkc"
+  },
+  "Episode_90": {
+    "videoId": "VVcu0HzmF7Y",
+    "title": "Daily English Conversation Practice: The Psychology of Modern Loneliness | Speak English Naturally",
+    "scheduledPublishAt": "2027-02-11T14:00:00Z",
+    "localScheduledTime": "2027-02-11 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-27T00:14:17.200542",
+    "url": "https://youtu.be/VVcu0HzmF7Y"
+  },
+  "Episode_91": {
+    "videoId": "fBUdPFamagQ",
+    "title": "Daily English Conversation Practice: Mastering Public Speaking | Speak English Naturally",
+    "scheduledPublishAt": "2027-02-12T14:00:00Z",
+    "localScheduledTime": "2027-02-12 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-27T00:16:20.515514",
+    "url": "https://youtu.be/fBUdPFamagQ"
+  },
+  "Episode_92": {
+    "videoId": "7fbgLw2KcTE",
+    "title": "Daily English Conversation Practice: The Power of Cognitive Reframing | Speak English Naturally",
+    "scheduledPublishAt": "2027-02-13T14:00:00Z",
+    "localScheduledTime": "2027-02-13 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-27T00:19:05.311201",
+    "url": "https://youtu.be/7fbgLw2KcTE"
+  },
+  "Episode_93": {
+    "videoId": "Hbd8TqP399Q",
+    "title": "Daily English Conversation Practice: The Art of Strategic Patience | Speak English Naturally",
+    "scheduledPublishAt": "2027-02-14T14:00:00Z",
+    "localScheduledTime": "2027-02-14 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-27T00:21:52.157210",
+    "url": "https://youtu.be/Hbd8TqP399Q"
+  },
+  "Episode_94": {
+    "videoId": "bA2UDYPUBE0",
+    "title": "Daily English Conversation Practice: The Psychology of High-Trust Teams | Speak English Naturally",
+    "scheduledPublishAt": "2027-02-15T14:00:00Z",
+    "localScheduledTime": "2027-02-15 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-27T00:24:17.209385",
+    "url": "https://youtu.be/bA2UDYPUBE0"
+  },
+  "Episode_95": {
+    "videoId": "aQI1GwETH-8",
+    "title": "Daily English Conversation Practice: The Architecture of Willpower | Speak English Naturally",
+    "scheduledPublishAt": "2027-02-16T14:00:00Z",
+    "localScheduledTime": "2027-02-16 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-27T00:27:09.686882",
+    "url": "https://youtu.be/aQI1GwETH-8"
+  },
+  "Episode_96": {
+    "videoId": "iqUyuvsZFBY",
+    "title": "Daily English Conversation Practice: The Art of Intellectual Humility | Speak English Naturally",
+    "scheduledPublishAt": "2027-02-17T14:00:00Z",
+    "localScheduledTime": "2027-02-17 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-27T00:29:08.446392",
+    "url": "https://youtu.be/iqUyuvsZFBY"
+  },
+  "Episode_97": {
+    "videoId": "H6yS-jwmYro",
+    "title": "Daily English Conversation Practice: The Science of Social Charisma | Speak English Naturally",
+    "scheduledPublishAt": "2027-02-18T14:00:00Z",
+    "localScheduledTime": "2027-02-18 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-27T00:31:47.184443",
+    "url": "https://youtu.be/H6yS-jwmYro"
+  },
+  "Episode_98": {
+    "videoId": "aVx5cEjeOjg",
+    "title": "Daily English Conversation Practice: Financial Antifragility | Speak English Naturally",
+    "scheduledPublishAt": "2027-02-19T14:00:00Z",
+    "localScheduledTime": "2027-02-19 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-27T00:34:40.571404",
+    "url": "https://youtu.be/aVx5cEjeOjg"
+  },
+  "Episode_99": {
+    "videoId": "fw-gn4dYxOA",
+    "title": "Daily English Conversation Practice: Mastering the Uncomfortable Truth | Speak English Naturally",
+    "scheduledPublishAt": "2027-02-20T14:00:00Z",
+    "localScheduledTime": "2027-02-20 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-27T00:37:13.727863",
+    "url": "https://youtu.be/fw-gn4dYxOA"
+  },
+  "Episode_100": {
+    "videoId": "9jam5ghRG94",
+    "title": "Daily English Conversation Practice: The Centenary Masterclass | Speak English Naturally",
+    "scheduledPublishAt": "2027-02-21T14:00:00Z",
+    "localScheduledTime": "2027-02-21 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-27T00:39:57.753620",
+    "url": "https://youtu.be/9jam5ghRG94"
+  },
+  "Episode_101": {
+    "videoId": "p6ka5D41Hho",
+    "title": "Daily English Conversation Practice: The Science of Deep Intuition | Speak English Naturally",
+    "scheduledPublishAt": "2027-02-22T14:00:00Z",
+    "localScheduledTime": "2027-02-22 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-27T00:42:36.896398",
+    "url": "https://youtu.be/p6ka5D41Hho"
+  },
+  "Episode_102": {
+    "videoId": "Nt3YkTa-Swo",
+    "title": "Daily English Conversation Practice: The Art of Strategic Simplicity | Speak English Naturally",
+    "scheduledPublishAt": "2027-02-23T14:00:00Z",
+    "localScheduledTime": "2027-02-23 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-27T00:45:31.735640",
+    "url": "https://youtu.be/Nt3YkTa-Swo"
+  },
+  "Episode_103": {
+    "videoId": "sUPp4HwGaMI",
+    "title": "Daily English Conversation Practice: The Stoic Sanctuary | Speak English Naturally",
+    "scheduledPublishAt": "2027-02-24T14:00:00Z",
+    "localScheduledTime": "2027-02-24 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-27T00:48:08.671972",
+    "url": "https://youtu.be/sUPp4HwGaMI"
+  },
+  "Episode_104": {
+    "videoId": "2tuCI3AaDAE",
+    "title": "Daily English Conversation Practice: The Psychology of High-Agency Living | Speak English Naturally",
+    "scheduledPublishAt": "2027-02-25T14:00:00Z",
+    "localScheduledTime": "2027-02-25 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-27T00:50:21.585532",
+    "url": "https://youtu.be/2tuCI3AaDAE"
+  },
+  "Episode_105": {
+    "videoId": "XfbKT5tJ6KE",
+    "title": "Daily English Conversation Practice: The Science of Habit Stacking & Friction Design | Speak English",
+    "scheduledPublishAt": "2027-02-26T14:00:00Z",
+    "localScheduledTime": "2027-02-26 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-27T00:52:54.367400",
+    "url": "https://youtu.be/XfbKT5tJ6KE"
+  },
+  "Episode_106": {
+    "videoId": "IxVaQcTMJdY",
+    "title": "Daily English Conversation Practice: Master the Art of Persuasion | Speak English Naturally",
+    "scheduledPublishAt": "2027-02-27T14:00:00Z",
+    "localScheduledTime": "2027-02-27 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-27T00:55:11.070158",
+    "url": "https://youtu.be/IxVaQcTMJdY"
+  },
+  "Episode_107": {
+    "videoId": "kgvHoXPHdqQ",
+    "title": "Daily English Conversation Practice: The Antifragile Mindset | Speak English Naturally",
+    "scheduledPublishAt": "2027-02-28T14:00:00Z",
+    "localScheduledTime": "2027-02-28 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-27T00:57:37.354297",
+    "url": "https://youtu.be/kgvHoXPHdqQ"
+  },
+  "Episode_108": {
+    "videoId": "xtYWKo0Ekmg",
+    "title": "Daily English Conversation Practice: The Architecture of Peak Creativity | Speak English Naturally",
+    "scheduledPublishAt": "2027-03-01T14:00:00Z",
+    "localScheduledTime": "2027-03-01 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-27T01:00:04.865038",
+    "url": "https://youtu.be/xtYWKo0Ekmg"
+  },
+  "Episode_109": {
+    "videoId": "8uGYv5rLSGo",
+    "title": "Daily English Conversation Practice: Mastering Cross-Cultural Communication | Speak Confidently",
+    "scheduledPublishAt": "2027-03-02T14:00:00Z",
+    "localScheduledTime": "2027-03-02 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-27T01:02:57.501240",
+    "url": "https://youtu.be/8uGYv5rLSGo"
+  },
+  "Episode_110": {
+    "videoId": "3JBgrsA2hi8",
+    "title": "Daily English Conversation Practice: The Science of Sleep & Cognitive Recovery | Speak Confidently",
+    "scheduledPublishAt": "2027-03-03T14:00:00Z",
+    "localScheduledTime": "2027-03-03 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-27T01:04:51.555093",
+    "url": "https://youtu.be/3JBgrsA2hi8"
+  },
+  "Episode_111": {
+    "videoId": "9u8_8O3-zfE",
+    "title": "Daily English Conversation Practice: Financial Literacy & Behavioral Economics | Speak Confidently",
+    "scheduledPublishAt": "2027-03-04T14:00:00Z",
+    "localScheduledTime": "2027-03-04 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-27T01:07:10.940705",
+    "url": "https://youtu.be/9u8_8O3-zfE"
+  },
+  "Episode_112": {
+    "videoId": "GhdcsLyW2qA",
+    "title": "Daily English Conversation Practice: The Art of Critical Thinking | Speak English Naturally",
+    "scheduledPublishAt": "2027-03-05T14:00:00Z",
+    "localScheduledTime": "2027-03-05 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-27T01:09:40.345687",
+    "url": "https://youtu.be/GhdcsLyW2qA"
+  },
+  "Episode_113": {
+    "videoId": "Le8Y3wRzaV0",
+    "title": "Daily English Conversation Practice: The Psychology of Forgiveness & Letting Go | Speak Confidently",
+    "scheduledPublishAt": "2027-03-06T14:00:00Z",
+    "localScheduledTime": "2027-03-06 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-27T01:11:27.915710",
+    "url": "https://youtu.be/Le8Y3wRzaV0"
+  },
+  "Episode_114": {
+    "videoId": "TDELV75FSIk",
+    "title": "Daily English Conversation Practice: Negotiation Mastery & High-Stakes Influence | Speak Confidently",
+    "scheduledPublishAt": "2027-03-07T14:00:00Z",
+    "localScheduledTime": "2027-03-07 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-27T01:14:08.162677",
+    "url": "https://youtu.be/TDELV75FSIk"
+  },
+  "Episode_115": {
+    "videoId": "FC6_6R-8qXo",
+    "title": "Daily English Conversation Practice: The Architecture of Clear Thinking | Speak English Naturally",
+    "scheduledPublishAt": "2027-03-08T14:00:00Z",
+    "localScheduledTime": "2027-03-08 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-27T01:16:30.046928",
+    "url": "https://youtu.be/FC6_6R-8qXo"
+  },
+  "Episode_116": {
+    "videoId": "nD0t0tV8Z58",
+    "title": "Daily English Conversation Practice: The Science of Body Language & Non-Verbal Dominance",
+    "scheduledPublishAt": "2027-03-09T14:00:00Z",
+    "localScheduledTime": "2027-03-09 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-27T01:19:11.324335",
+    "url": "https://youtu.be/nD0t0tV8Z58"
+  },
+  "Episode_117": {
+    "videoId": "mWnQWT6rJh0",
+    "title": "Daily English Conversation Practice: The Power of Radical Self-Honesty | Speak English Naturally",
+    "scheduledPublishAt": "2027-03-10T14:00:00Z",
+    "localScheduledTime": "2027-03-10 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-27T01:20:57.543788",
+    "url": "https://youtu.be/mWnQWT6rJh0"
+  },
+  "Episode_118": {
+    "videoId": "MBLN3si080E",
+    "title": "Daily English Conversation Practice: Deep Work & Cognitive Monotasking | Speak English Naturally",
+    "scheduledPublishAt": "2027-03-11T14:00:00Z",
+    "localScheduledTime": "2027-03-11 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-27T01:24:50.550716",
+    "url": "https://youtu.be/MBLN3si080E"
+  },
+  "Episode_119": {
+    "videoId": "FUy9yyDKVsU",
+    "title": "Daily English Conversation Practice: The Charisma Myth | Speak English Naturally",
+    "scheduledPublishAt": "2027-03-12T14:00:00Z",
+    "localScheduledTime": "2027-03-12 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-27T01:26:54.464461",
+    "url": "https://youtu.be/FUy9yyDKVsU"
+  },
+  "Episode_120": {
+    "videoId": "hsKCNqiBSjU",
+    "title": "Daily English Conversation Practice: The Science of Longevity & Healthspan | Speak English Naturally",
+    "scheduledPublishAt": "2027-03-13T14:00:00Z",
+    "localScheduledTime": "2027-03-13 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-27T01:29:13.530935",
+    "url": "https://youtu.be/hsKCNqiBSjU"
+  },
+  "Episode_121": {
+    "videoId": "uJih5OIYB5o",
+    "title": "Daily English Conversation Practice: Mastering the Art of Rhetoric | Speak English Naturally",
+    "scheduledPublishAt": "2027-03-14T14:00:00Z",
+    "localScheduledTime": "2027-03-14 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-27T01:31:08.637685",
+    "url": "https://youtu.be/uJih5OIYB5o"
+  },
+  "Episode_122": {
+    "videoId": "wTq_Kb4m5aw",
+    "title": "Daily English Conversation Practice: The Psychology of Status & Ambition | Speak English Naturally",
+    "scheduledPublishAt": "2027-03-15T14:00:00Z",
+    "localScheduledTime": "2027-03-15 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-27T01:33:53.587909",
+    "url": "https://youtu.be/wTq_Kb4m5aw"
+  },
+  "Episode_123": {
+    "videoId": "7qKUgfnIQCE",
+    "title": "Daily English Conversation Practice: The Stoic Art of Dying Well | Speak English Naturally",
+    "scheduledPublishAt": "2027-03-16T14:00:00Z",
+    "localScheduledTime": "2027-03-16 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-27T01:36:04.071331",
+    "url": "https://youtu.be/7qKUgfnIQCE"
+  },
+  "Episode_124": {
+    "videoId": "f3bzH_5e-Lk",
+    "title": "Daily English Conversation Practice: The Psychology of Money & Financial Freedom | Speak Confidently",
+    "scheduledPublishAt": "2027-03-17T14:00:00Z",
+    "localScheduledTime": "2027-03-17 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-27T01:37:53.631913",
+    "url": "https://youtu.be/f3bzH_5e-Lk"
+  },
+  "Episode_125": {
+    "videoId": "7z95HL-7qq0",
+    "title": "Daily English Conversation Practice: The Sovereign Mind & The Crowd | Speak English Naturally",
+    "scheduledPublishAt": "2027-03-18T14:00:00Z",
+    "localScheduledTime": "2027-03-18 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-27T01:40:36.172701",
+    "url": "https://youtu.be/7z95HL-7qq0"
+  },
+  "Episode_126": {
+    "videoId": "jtSAnF-CHc4",
+    "title": "Daily English Conversation Practice: The Architecture of Atomic Habits | Speak English Naturally",
+    "scheduledPublishAt": "2027-03-19T14:00:00Z",
+    "localScheduledTime": "2027-03-19 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-27T01:42:33.188704",
+    "url": "https://youtu.be/jtSAnF-CHc4"
+  },
+  "Episode_127": {
+    "videoId": "uWiFaEG1lns",
+    "title": "Daily English Conversation Practice: The Art of Difficult Conversations | Speak English Naturally",
+    "scheduledPublishAt": "2027-03-20T14:00:00Z",
+    "localScheduledTime": "2027-03-20 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-27T01:44:26.373473",
+    "url": "https://youtu.be/uWiFaEG1lns"
+  },
+  "Episode_128": {
+    "videoId": "HSdyw0baLsg",
+    "title": "Daily English Conversation Practice: The Antifragile Career & High-Agency Trajectory | Speak English",
+    "scheduledPublishAt": "2027-03-21T14:00:00Z",
+    "localScheduledTime": "2027-03-21 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-27T01:46:24.160096",
+    "url": "https://youtu.be/HSdyw0baLsg"
+  },
+  "Episode_129": {
+    "videoId": "I_KGlwLM3yA",
+    "title": "Daily English Conversation Practice: The Architecture of Memory & Rapid Mastery | Speak Confidently",
+    "scheduledPublishAt": "2027-03-22T14:00:00Z",
+    "localScheduledTime": "2027-03-22 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-27T01:48:30.054078",
+    "url": "https://youtu.be/I_KGlwLM3yA"
+  },
+  "Episode_130": {
+    "videoId": "-TetEayyvfw",
+    "title": "Daily English Conversation Practice: The Architecture of Influence & Pre-Suasion | Speak Confidently",
+    "scheduledPublishAt": "2027-03-23T14:00:00Z",
+    "localScheduledTime": "2027-03-23 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-27T01:50:27.294353",
+    "url": "https://youtu.be/-TetEayyvfw"
+  },
+  "Episode_131": {
+    "videoId": "C-GVww7iTrs",
+    "title": "Daily English Conversation Practice: Walden & Voluntary Simplicity | Speak English Naturally",
+    "scheduledPublishAt": "2027-03-24T14:00:00Z",
+    "localScheduledTime": "2027-03-24 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-27T01:52:23.132778",
+    "url": "https://youtu.be/C-GVww7iTrs"
+  },
+  "Episode_132": {
+    "videoId": "PmaBY9z3MWQ",
+    "title": "Daily English Conversation Practice: The Science of Stress Inoculation & Biological Resilience",
+    "scheduledPublishAt": "2027-03-25T14:00:00Z",
+    "localScheduledTime": "2027-03-25 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-27T01:55:15.613033",
+    "url": "https://youtu.be/PmaBY9z3MWQ"
+  },
+  "Episode_133": {
+    "videoId": "eK4-VALQGyg",
+    "title": "Daily English Conversation Practice: The Masterclass of Masterclasses | Speak English Naturally",
+    "scheduledPublishAt": "2027-03-26T14:00:00Z",
+    "localScheduledTime": "2027-03-26 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-27T01:57:57.314862",
+    "url": "https://youtu.be/eK4-VALQGyg"
+  },
+  "Episode_134": {
+    "videoId": "pXJ29c48cps",
+    "title": "Daily English Conversation Practice: The Psychology of Deep Concentration & Peak Immersion",
+    "scheduledPublishAt": "2027-03-27T14:00:00Z",
+    "localScheduledTime": "2027-03-27 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-27T01:59:47.914379",
+    "url": "https://youtu.be/pXJ29c48cps"
+  },
+  "Episode_135": {
+    "videoId": "M-X_tRECjtY",
+    "title": "Daily English Conversation Practice: The Architecture of Critical Thinking | Speak English Naturally",
+    "scheduledPublishAt": "2027-03-28T14:00:00Z",
+    "localScheduledTime": "2027-03-28 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-27T02:01:38.193773",
+    "url": "https://youtu.be/M-X_tRECjtY"
+  },
+  "Episode_136": {
+    "videoId": "n0QvcpPpctM",
+    "title": "Daily English Conversation Practice: The Power of Storytelling & Mythic Narrative | Speak English",
+    "scheduledPublishAt": "2027-03-29T14:00:00Z",
+    "localScheduledTime": "2027-03-29 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-27T02:03:42.432236",
+    "url": "https://youtu.be/n0QvcpPpctM"
+  },
+  "Episode_137": {
+    "videoId": "chLLLpLeO4w",
+    "title": "Daily English Conversation Practice: The Science of High-Trust Organizations | Speak Confidently",
+    "scheduledPublishAt": "2027-03-30T14:00:00Z",
+    "localScheduledTime": "2027-03-30 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-27T02:05:36.168395",
+    "url": "https://youtu.be/chLLLpLeO4w"
+  },
+  "Episode_138": {
+    "videoId": "1tAh_NE3unk",
+    "title": "Daily English Conversation Practice: The Art of Strategic Patience & Long-Term Compounding",
+    "scheduledPublishAt": "2027-03-31T14:00:00Z",
+    "localScheduledTime": "2027-03-31 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-27T02:07:26.688392",
+    "url": "https://youtu.be/1tAh_NE3unk"
+  },
+  "Episode_139": {
+    "videoId": "_HSoebw-68I",
+    "title": "Daily English Conversation Practice: Mastering Emotional Agility | Speak English Naturally",
+    "scheduledPublishAt": "2027-04-01T14:00:00Z",
+    "localScheduledTime": "2027-04-01 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-27T02:09:19.840420",
+    "url": "https://youtu.be/_HSoebw-68I"
+  },
+  "Episode_140": {
+    "videoId": "TnKsBLD-08Q",
+    "title": "Daily English Conversation Practice: The Architecture of Systems Thinking | Speak English Naturally",
+    "scheduledPublishAt": "2027-04-02T14:00:00Z",
+    "localScheduledTime": "2027-04-02 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-27T02:11:25.241544",
+    "url": "https://youtu.be/TnKsBLD-08Q"
+  },
+  "Episode_141": {
+    "videoId": "-aSx_akeTpA",
+    "title": "Daily English Conversation Practice: The Art of Negotiation Under Pressure | Speak English Naturally",
+    "scheduledPublishAt": "2027-04-03T14:00:00Z",
+    "localScheduledTime": "2027-04-03 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-27T02:13:17.237993",
+    "url": "https://youtu.be/-aSx_akeTpA"
+  },
+  "Episode_142": {
+    "videoId": "7xkEPPnLHkA",
+    "title": "Daily English Conversation Practice: The Science of Habit Liberation | Speak English Naturally",
+    "scheduledPublishAt": "2027-04-04T14:00:00Z",
+    "localScheduledTime": "2027-04-04 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-27T02:15:21.621756",
+    "url": "https://youtu.be/7xkEPPnLHkA"
+  },
+  "Episode_143": {
+    "videoId": "SJe98cr_yxY",
+    "title": "Daily English Conversation Practice: The Sovereign Communicator & The Philosophy of Marcus Aurelius",
+    "scheduledPublishAt": "2027-04-05T14:00:00Z",
+    "localScheduledTime": "2027-04-05 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-27T02:17:09.710114",
+    "url": "https://youtu.be/SJe98cr_yxY"
+  },
+  "Episode_144": {
+    "videoId": "zEvaRT1aBE4",
+    "title": "Daily English Conversation Practice: The Renaissance Mind & The Polymath Advantage | Speak English",
+    "scheduledPublishAt": "2027-04-06T14:00:00Z",
+    "localScheduledTime": "2027-04-06 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-27T02:19:13.596721",
+    "url": "https://youtu.be/zEvaRT1aBE4"
+  },
+  "Episode_145": {
+    "videoId": "JZLDPs2FxQc",
+    "title": "Daily English Conversation Practice: The Science of First-Principles Thinking | Speak Confidently",
+    "scheduledPublishAt": "2027-04-07T14:00:00Z",
+    "localScheduledTime": "2027-04-07 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-27T02:21:03.425989",
+    "url": "https://youtu.be/JZLDPs2FxQc"
+  },
+  "Episode_146": {
+    "videoId": "ZHa9QqNkYT8",
+    "title": "Daily English Conversation Practice: The Architecture of High-Stakes Decision Making | Speak English",
+    "scheduledPublishAt": "2027-04-08T14:00:00Z",
+    "localScheduledTime": "2027-04-08 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-27T02:23:16.639669",
+    "url": "https://youtu.be/ZHa9QqNkYT8"
+  },
+  "Episode_147": {
+    "videoId": "N7bcPJt42kY",
+    "title": "Daily English Conversation Practice: The Art of Conversational Gravitas | Speak English Naturally",
+    "scheduledPublishAt": "2027-04-09T14:00:00Z",
+    "localScheduledTime": "2027-04-09 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-27T02:25:06.233989",
+    "url": "https://youtu.be/N7bcPJt42kY"
   }
 }
