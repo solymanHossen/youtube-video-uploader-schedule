@@ -1427,7 +1427,7 @@
     "scheduledPublishAt": "2027-04-21T14:00:00Z",
     "localScheduledTime": "2027-04-21 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-27T10:32:29.034748",
+    "verifiedLive": true,
     "url": "https://youtu.be/3TDsHVzZXd8"
   }
 }
