@@ -227,11 +227,11 @@ def upload_and_schedule_episode(youtube, episode_data: dict, state: dict) -> boo
     except HttpError as e:
         print(f"[-] HTTP Error uploading {ep_key}: {e}")
         err_str = str(e).lower()
-        if e.resp.status in [403, 429] and ("quota" in err_str or "ratelimit" in err_str):
-            print("\n[!] CRITICAL: YouTube API daily upload quota exceeded!")
-            print("    YouTube Data API has a daily upload quota limit.")
-            print("    The upload script has saved state and can safely resume when the quota resets.")
-            raise QuotaExceededError(f"YouTube daily quota limit reached: {e}")
+        if "uploadlimitexceeded" in err_str or (e.resp.status in [403, 429] and ("quota" in err_str or "ratelimit" in err_str)):
+            print("\n[!] CRITICAL: YouTube daily upload limit reached!")
+            print("    YouTube channel or API has reached the maximum allowed video uploads for this 24-hour period.")
+            print("    The upload script has saved state and can safely resume when the 24-hour rolling limit resets.")
+            raise QuotaExceededError(f"YouTube daily upload limit reached: {e}")
         return False
     except Exception as e:
         print(f"[-] Unexpected error uploading {ep_key}: {e}")
