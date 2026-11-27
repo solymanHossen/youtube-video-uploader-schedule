@@ -88,6 +88,11 @@ def get_authenticated_service():
 
     return build("youtube", "v3", credentials=creds)
 
+class QuotaExceededError(Exception):
+    """Raised when YouTube API quota (daily upload limit) is exceeded."""
+    pass
+
+
 def upload_and_schedule_episode(youtube, episode_data: dict, state: dict) -> bool:
     """
     Uploads a single episode video, schedules it, and uploads thumbnail.
@@ -221,10 +226,12 @@ def upload_and_schedule_episode(youtube, episode_data: dict, state: dict) -> boo
 
     except HttpError as e:
         print(f"[-] HTTP Error uploading {ep_key}: {e}")
-        if e.resp.status == 403 and "quotaExceeded" in str(e):
+        err_str = str(e).lower()
+        if e.resp.status in [403, 429] and ("quota" in err_str or "ratelimit" in err_str):
             print("\n[!] CRITICAL: YouTube API daily upload quota exceeded!")
-            print("    YouTube Data API has a 10,000 unit/day default quota (1600 units per video upload).")
-            print("    The upload script has saved state and can safely resume tomorrow.")
+            print("    YouTube Data API has a daily upload quota limit.")
+            print("    The upload script has saved state and can safely resume when the quota resets.")
+            raise QuotaExceededError(f"YouTube daily quota limit reached: {e}")
         return False
     except Exception as e:
         print(f"[-] Unexpected error uploading {ep_key}: {e}")

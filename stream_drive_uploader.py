@@ -42,6 +42,7 @@ from youtube_uploader import (
     load_upload_state,
     save_upload_state,
     upload_and_schedule_episode,
+    QuotaExceededError,
     TOKEN_FILE,
     SCOPES
 )
@@ -398,6 +399,15 @@ def stream_process_episode(youtube, ep_info: dict, state: dict, inventory_by_tit
     return success
 
 
+def get_seconds_until_quota_reset():
+    """Calculates seconds until the next 08:05:00 UTC (2:05 PM BST) YouTube quota reset."""
+    now_utc = datetime.now(pytz.utc)
+    target_utc = now_utc.replace(hour=8, minute=5, second=0, microsecond=0)
+    if now_utc >= target_utc:
+        target_utc += timedelta(days=1)
+    return int((target_utc - now_utc).total_seconds())
+
+
 def main():
     parser = argparse.ArgumentParser(description="Stream download from Google Drive and upload to YouTube with Zero-Duplicate Guarantee")
     parser.add_argument("--start", type=int, default=1, help="Starting episode number")
@@ -500,18 +510,61 @@ def main():
             print("[*] Note: Google Drive API not authorized; falling back to direct proxy download.")
 
         uploaded_count = 0
-        for ep_num in pending_eps:
-            info = ep_catalog[ep_num]
-            print(f"\n>>> PROCESSING EPISODE {ep_num} ({uploaded_count + 1}/{len(pending_eps)}) <<<")
-            ok = stream_process_episode(youtube, info, state, inventory_by_title, inventory_by_date, seen_ids, drive_service=drive_service)
-            if ok:
-                uploaded_count += 1
-                print(f"[✓] Episode {ep_num} completed successfully.")
-            else:
-                print(f"[✗] Episode {ep_num} stopped. Check log.")
-                break
+        total_targets = len(pending_eps)
 
-        print(f"\n[+] Finished streaming run: {uploaded_count}/{len(pending_eps)} episodes scheduled.")
+        while pending_eps:
+            try:
+                for ep_num in list(pending_eps):
+                    info = ep_catalog[ep_num]
+                    print(f"\n>>> PROCESSING EPISODE {ep_num} ({uploaded_count + 1}/{total_targets}) <<<")
+                    ok = stream_process_episode(
+                        youtube,
+                        info,
+                        state,
+                        inventory_by_title,
+                        inventory_by_date,
+                        seen_ids,
+                        drive_service=drive_service
+                    )
+                    if ok:
+                        uploaded_count += 1
+                        pending_eps.remove(ep_num)
+                        print(f"[✓] Episode {ep_num} completed successfully.")
+                    else:
+                        print(f"[✗] Episode {ep_num} stopped.")
+                        break
+
+            except QuotaExceededError as qe:
+                diff_sec = get_seconds_until_quota_reset()
+                now_bst = datetime.now(pytz.timezone("Asia/Dhaka"))
+                resume_bst = (now_bst + timedelta(seconds=diff_sec)).strftime("%I:%M %p %Z")
+                hours = diff_sec // 3600
+                mins = (diff_sec % 3600) // 60
+                print("\n" + "=" * 80)
+                print("   [!] YOUTUBE API DAILY UPLOAD QUOTA REACHED. AUTO-RESUME ACTIVATED.")
+                print(f"       Sleeping {hours}h {mins}m until {resume_bst}...")
+                print("=" * 80 + "\n")
+
+                # Sleep in intervals with periodic countdown logs
+                while diff_sec > 0:
+                    sleep_chunk = min(diff_sec, 600)
+                    time.sleep(sleep_chunk)
+                    diff_sec = get_seconds_until_quota_reset()
+                    hours = diff_sec // 3600
+                    mins = (diff_sec % 3600) // 60
+                    if diff_sec > 60:
+                        print(f"[*] Quota countdown: {hours}h {mins}m remaining until automatic resume...")
+
+                print("\n[+] WAKING UP! Quota reset window reached. Re-authenticating and resuming uploads...")
+                time.sleep(10)
+                youtube = get_authenticated_service()
+                drive_service = get_drive_service()
+                inventory_by_title, inventory_by_date, seen_ids = fetch_live_channel_inventory(youtube)
+                continue
+
+            break
+
+        print(f"\n[+] Finished streaming run: {uploaded_count}/{total_targets} episodes scheduled.")
 
 
 if __name__ == "__main__":
