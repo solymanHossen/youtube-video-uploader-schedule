@@ -1328,7 +1328,7 @@
     "scheduledPublishAt": "2027-04-10T14:00:00Z",
     "localScheduledTime": "2027-04-10 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-27T09:46:34.616687",
+    "verifiedLive": true,
     "url": "https://youtu.be/nRuEZQYBs7Q"
   },
   "Episode_149": {
@@ -1337,7 +1337,7 @@
     "scheduledPublishAt": "2027-04-11T14:00:00Z",
     "localScheduledTime": "2027-04-11 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-27T09:50:27.615239",
+    "verifiedLive": true,
     "url": "https://youtu.be/Q-IXFOdXAbg"
   },
   "Episode_150": {
@@ -1346,7 +1346,7 @@
     "scheduledPublishAt": "2027-04-12T14:00:00Z",
     "localScheduledTime": "2027-04-12 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-27T09:53:34.133529",
+    "verifiedLive": true,
     "url": "https://youtu.be/gMDd3uOrhWY"
   },
   "Episode_151": {
@@ -1355,7 +1355,7 @@
     "scheduledPublishAt": "2027-04-13T14:00:00Z",
     "localScheduledTime": "2027-04-13 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-27T09:57:05.490900",
+    "verifiedLive": true,
     "url": "https://youtu.be/8duJfQyn-DU"
   },
   "Episode_152": {
@@ -1364,7 +1364,7 @@
     "scheduledPublishAt": "2027-04-14T14:00:00Z",
     "localScheduledTime": "2027-04-14 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-27T10:00:41.056352",
+    "verifiedLive": true,
     "url": "https://youtu.be/xK-8EbC6ZTo"
   },
   "Episode_153": {
@@ -1373,7 +1373,7 @@
     "scheduledPublishAt": "2027-04-15T14:00:00Z",
     "localScheduledTime": "2027-04-15 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-27T10:04:00.176424",
+    "verifiedLive": true,
     "url": "https://youtu.be/leaPzoWS4Kc"
   },
   "Episode_154": {
@@ -1382,7 +1382,7 @@
     "scheduledPublishAt": "2027-04-16T14:00:00Z",
     "localScheduledTime": "2027-04-16 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-27T10:07:22.542112",
+    "verifiedLive": true,
     "url": "https://youtu.be/WRp5Z_U_w74"
   },
   "Episode_155": {
@@ -1391,7 +1391,7 @@
     "scheduledPublishAt": "2027-04-17T14:00:00Z",
     "localScheduledTime": "2027-04-17 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-27T10:11:11.828528",
+    "verifiedLive": true,
     "url": "https://youtu.be/sogfZWXaBvE"
   },
   "Episode_156": {
@@ -1400,7 +1400,7 @@
     "scheduledPublishAt": "2027-04-18T14:00:00Z",
     "localScheduledTime": "2027-04-18 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-27T10:15:05.306879",
+    "verifiedLive": true,
     "url": "https://youtu.be/eVAFzDql1hg"
   },
   "Episode_157": {
@@ -1409,7 +1409,7 @@
     "scheduledPublishAt": "2027-04-19T14:00:00Z",
     "localScheduledTime": "2027-04-19 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-27T10:18:16.611200",
+    "verifiedLive": true,
     "url": "https://youtu.be/d3fi6Ud6274"
   },
   "Episode_158": {
@@ -1418,7 +1418,16 @@
     "scheduledPublishAt": "2027-04-20T14:00:00Z",
     "localScheduledTime": "2027-04-20 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-27T10:20:58.068479",
+    "verifiedLive": true,
     "url": "https://youtu.be/nk-Ty5kiklA"
+  },
+  "Episode_159": {
+    "videoId": "3TDsHVzZXd8",
+    "title": "Daily English Conversation Practice: The Architecture of Deep Sleep & Cognitive Restoration",
+    "scheduledPublishAt": "2027-04-21T14:00:00Z",
+    "localScheduledTime": "2027-04-21 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-27T10:32:29.034748",
+    "url": "https://youtu.be/3TDsHVzZXd8"
   }
 }
