@@ -38,10 +38,33 @@ def build_file_map_from_log(log_path):
 
     return folder_file_map, filename_map
 
-def download_drive_file(file_id: str, dest_path: str, max_retries: int = 3) -> bool:
+def download_drive_file(file_id: str, dest_path: str, max_retries: int = 3, drive_service=None) -> bool:
     os.makedirs(os.path.dirname(dest_path), exist_ok=True)
     temp_path = dest_path + ".part"
 
+    # 1. If official Google Drive API service is provided, use official API download
+    if drive_service:
+        from googleapiclient.http import MediaIoBaseDownload
+        import io
+        for attempt in range(1, max_retries + 1):
+            try:
+                request = drive_service.files().get_media(fileId=file_id)
+                with open(temp_path, "wb") as f:
+                    downloader = MediaIoBaseDownload(f, request, chunksize=10 * 1024 * 1024)
+                    done = False
+                    while not done:
+                        status, done = downloader.next_chunk()
+                if os.path.exists(temp_path) and os.path.getsize(temp_path) > 0:
+                    os.replace(temp_path, dest_path)
+                    return True
+            except Exception as e:
+                print(f"[!] Drive API download attempt {attempt}/{max_retries} failed for {os.path.basename(dest_path)}: {e}")
+                time.sleep(2)
+        if os.path.exists(temp_path):
+            os.remove(temp_path)
+        return False
+
+    # 2. Fallback to direct HTTP proxy download
     for attempt in range(1, max_retries + 1):
         try:
             session = requests.Session()
@@ -60,6 +83,15 @@ def download_drive_file(file_id: str, dest_path: str, max_retries: int = 3) -> b
                         if name:
                             params[name] = val
                     resp = session.get(action, params=params, stream=True, timeout=30)
+
+            # Check if second response is also HTML (e.g. Quota exceeded page)
+            if "text/html" in resp.headers.get("Content-Type", ""):
+                soup2 = BeautifulSoup(resp.text, "html.parser")
+                title_text = soup2.title.text if soup2.title else ""
+                if "quota exceeded" in title_text.lower():
+                    print(f"[-] Google Drive quota exceeded for {os.path.basename(dest_path)}")
+                    time.sleep(2)
+                    continue
 
             if resp.status_code != 200:
                 print(f"[-] HTTP error {resp.status_code} for {os.path.basename(dest_path)}")

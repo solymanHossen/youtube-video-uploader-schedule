@@ -8,7 +8,8 @@ from config import CREDENTIALS_FILE, TOKEN_FILE
 
 SCOPES = [
     "https://www.googleapis.com/auth/youtube.upload",
-    "https://www.googleapis.com/auth/youtube"
+    "https://www.googleapis.com/auth/youtube",
+    "https://www.googleapis.com/auth/drive.readonly"
 ]
 
 def main():

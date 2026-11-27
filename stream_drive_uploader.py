@@ -41,8 +41,24 @@ from youtube_uploader import (
     get_authenticated_service,
     load_upload_state,
     save_upload_state,
-    upload_and_schedule_episode
+    upload_and_schedule_episode,
+    TOKEN_FILE,
+    SCOPES
 )
+from google.oauth2.credentials import Credentials
+from googleapiclient.discovery import build
+
+
+def get_drive_service():
+    """Builds authenticated Google Drive v3 service if credentials support drive scope."""
+    if os.path.exists(TOKEN_FILE):
+        try:
+            creds = Credentials.from_authorized_user_file(TOKEN_FILE, SCOPES)
+            if creds and creds.valid:
+                return build('drive', 'v3', credentials=creds)
+        except Exception:
+            return None
+    return None
 
 TASK_LOG_PATH = "/home/solyman/.gemini/antigravity/brain/f78bd80d-b91b-4f42-80a6-7c99a62e5427/.system_generated/tasks/task-324.log"
 SCHEDULE_ANCHOR_DATE = datetime(2026, 11, 14)
@@ -237,7 +253,7 @@ def generate_fallback_metadata(ep_num: int, folder_name: str):
     return title, desc, tags
 
 
-def stream_process_episode(youtube, ep_info: dict, state: dict, inventory_by_title: dict, inventory_by_date: dict, seen_ids: set):
+def stream_process_episode(youtube, ep_info: dict, state: dict, inventory_by_title: dict, inventory_by_date: dict, seen_ids: set, drive_service=None):
     """
     Downloads assets, validates against YouTube live inventory, uploads video and thumbnail,
     saves state, and cleans up local video file.
@@ -263,7 +279,7 @@ def stream_process_episode(youtube, ep_info: dict, state: dict, inventory_by_tit
         local_meta_path = os.path.join(local_folder, m_fname)
         if not os.path.exists(local_meta_path) or os.path.getsize(local_meta_path) == 0:
             print(f"[*] Downloading metadata for Episode {ep_num}...")
-            download_drive_file(m_fid, local_meta_path)
+            download_drive_file(m_fid, local_meta_path, drive_service=drive_service)
 
         if os.path.exists(local_meta_path) and os.path.getsize(local_meta_path) > 0:
             title, desc, tags = parse_metadata_file(local_meta_path, folder_name)
@@ -326,12 +342,12 @@ def stream_process_episode(youtube, ep_info: dict, state: dict, inventory_by_tit
         local_thumb_path = os.path.join(local_folder, t_fname)
         if not os.path.exists(local_thumb_path) or os.path.getsize(local_thumb_path) == 0:
             print(f"[*] Downloading thumbnail ({t_fname}) for Episode {ep_num}...")
-            download_drive_file(t_fid, local_thumb_path)
+            download_drive_file(t_fid, local_thumb_path, drive_service=drive_service)
 
     # 3. Download video file (.mp4) with size verification
     if not os.path.exists(local_video_path) or os.path.getsize(local_video_path) == 0:
         print(f"[*] Downloading video ({v_fname}) for Episode {ep_num} from Google Drive...")
-        ok_v = download_drive_file(v_fid, local_video_path)
+        ok_v = download_drive_file(v_fid, local_video_path, drive_service=drive_service)
         if not ok_v:
             print(f"[-] FAILED to download video for Episode {ep_num}.")
             return False
@@ -476,11 +492,18 @@ def main():
             print("[*] Dry-run complete.")
             return
 
+        # Get Drive service if authorized
+        drive_service = get_drive_service()
+        if drive_service:
+            print("[+] Google Drive API authenticated! Direct high-speed API downloads enabled.")
+        else:
+            print("[*] Note: Google Drive API not authorized; falling back to direct proxy download.")
+
         uploaded_count = 0
         for ep_num in pending_eps:
             info = ep_catalog[ep_num]
             print(f"\n>>> PROCESSING EPISODE {ep_num} ({uploaded_count + 1}/{len(pending_eps)}) <<<")
-            ok = stream_process_episode(youtube, info, state, inventory_by_title, inventory_by_date, seen_ids)
+            ok = stream_process_episode(youtube, info, state, inventory_by_title, inventory_by_date, seen_ids, drive_service=drive_service)
             if ok:
                 uploaded_count += 1
                 print(f"[✓] Episode {ep_num} completed successfully.")

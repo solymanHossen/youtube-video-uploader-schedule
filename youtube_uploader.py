@@ -29,7 +29,8 @@ from config import (
 
 SCOPES = [
     "https://www.googleapis.com/auth/youtube.upload",
-    "https://www.googleapis.com/auth/youtube"
+    "https://www.googleapis.com/auth/youtube",
+    "https://www.googleapis.com/auth/drive.readonly"
 ]
 
 def load_upload_state() -> dict:
@@ -113,6 +114,19 @@ def upload_and_schedule_episode(youtube, episode_data: dict, state: dict) -> boo
     print(f"    Tags ({len(tags)}): {', '.join(tags[:5])}...")
     print("=" * 60)
 
+    # Handle future scheduling vs past publish dates
+    status_dict = {
+        "selfDeclaredMadeForKids": DEFAULT_MADE_FOR_KIDS
+    }
+    from datetime import timezone
+    now_utc = datetime.now(timezone.utc)
+    target_dt = datetime.fromisoformat(publish_at.replace("Z", "+00:00"))
+    if target_dt > now_utc:
+        status_dict["privacyStatus"] = "private"
+        status_dict["publishAt"] = publish_at
+    else:
+        status_dict["privacyStatus"] = "public"
+
     body = {
         "snippet": {
             "title": title,
@@ -120,11 +134,7 @@ def upload_and_schedule_episode(youtube, episode_data: dict, state: dict) -> boo
             "tags": tags,
             "categoryId": DEFAULT_CATEGORY_ID
         },
-        "status": {
-            "privacyStatus": "private",  # Mandatory when publishAt is set
-            "publishAt": publish_at,
-            "selfDeclaredMadeForKids": DEFAULT_MADE_FOR_KIDS
-        }
+        "status": status_dict
     }
 
     # Resumable upload in 10MB chunks
