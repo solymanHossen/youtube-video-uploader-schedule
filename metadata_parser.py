@@ -37,14 +37,20 @@ def clean_and_format_title(raw_title: str) -> str:
     """
     Standardizes title format to match the channel branding:
     'Daily English Conversation Practice: <Topic> | <Hook>'
-    Completely removes 'Ep 3', 'Ep 4', 'Episode 41', etc.
+    Completely removes 'Ep 3', 'Ep 4', 'Episode 41', '_ep164_', etc.
     Guarantees title <= 100 characters for YouTube.
     """
     t = re.sub(r'^[•\-\*\d\.\s]+', '', raw_title).strip()
     
+    # Clean raw folder name patterns like EP164_ep164_... or _ep164_...
+    t = re.sub(r'^EP\d+[:_\s]*', '', t, flags=re.I)
+    t = re.sub(r'[_]+', ' ', t).strip()
+
     # If already starting with 'Daily English Conversation Practice:' and has no Ep/Episode word, keep it
-    if t.startswith('Daily English Conversation Practice:') and not re.search(r'\b(?:ep|episode)\b', t, re.I):
-        return t[:100]
+    if t.startswith('Daily English Conversation Practice:') and not re.search(r'(?:^|\s)(?:ep|episode)\b', t, re.I):
+        rest = t[len('Daily English Conversation Practice:'):].strip()
+        if not re.search(r'(?:^|\s)(?:ep|episode)\b', rest, re.I) and not rest.startswith('_'):
+            return t[:100]
 
     topic = None
     # Extract topic from known formats
@@ -63,15 +69,17 @@ def clean_and_format_title(raw_title: str) -> str:
         topic = m3.group(1).strip()
     else:
         cleaned = re.sub(r'Daily Speak English\s*[-|]?\s*', '', t, flags=re.I)
-        cleaned = re.sub(r'\b(?:Ep|Episode)\s*[-_]?\s*\d+\s*[:|-]?\s*', '', cleaned, flags=re.I)
+        cleaned = re.sub(r'(?:^|\s)(?:Ep|Episode)\s*[-_]?\s*\d+\s*[:|-]?\s*', ' ', cleaned, flags=re.I)
         parts = [p.strip() for p in cleaned.split('|') if p.strip()]
         topic = parts[0] if parts else cleaned.strip()
 
     # Clean topic from any remaining Ep/Episode references
-    topic = re.sub(r'\b(?:Ep|Episode)\s*[-_]?\s*\d+\b[:\- ]*', '', topic, flags=re.I).strip()
+    topic = re.sub(r'(?:^|\s)(?:Ep|Episode)\s*[-_]?\s*\d+[:\- ]*', ' ', topic, flags=re.I).strip()
     # Remove speed indicators like (0.90x Speed)
     topic = re.sub(r'\(0\.\d+x\s*Speed\)', '', topic, flags=re.I).strip()
     topic = topic.strip(' |:-')
+    if topic.islower():
+        topic = topic.title()
 
     prefix = 'Daily English Conversation Practice: '
     
@@ -101,6 +109,7 @@ def clean_and_format_title(raw_title: str) -> str:
     truncated = topic[:max_topic_len].rsplit(' ', 1)[0]
     return f'{prefix}{truncated}'
 
+
 def parse_metadata_file(meta_path: str, fallback_title: str):
     """
     Parses YOUTUBE_METADATA.txt to extract:
@@ -114,7 +123,7 @@ def parse_metadata_file(meta_path: str, fallback_title: str):
     with open(meta_path, "r", encoding="utf-8", errors="ignore") as f:
         text = f.read()
 
-    # 1. Title: Look for Option 1 or (Recommended)
+    # 1. Title: Look for Option 1, (Recommended), Title:, or EPISODE \d+:
     title = fallback_title
     title_m = re.search(r'(?:Option\s*1\s*(?:\([^)]+\))?|\(Recommended\))\s*:\s*\n*([^\n=]+)', text, re.IGNORECASE)
     if title_m:
@@ -123,6 +132,14 @@ def parse_metadata_file(meta_path: str, fallback_title: str):
         std_title = re.search(r'(?:^|\n)(?:Title|শিরোনাম)\s*:\s*(.+?)(?=\n|$)', text, re.IGNORECASE)
         if std_title:
             title = std_title.group(1).strip()
+        else:
+            ep_title = re.search(r'(?:^|\n)EPISODE\s*\d+\s*:\s*(.+?)(?=\n|$)', text, re.IGNORECASE)
+            if ep_title:
+                title = ep_title.group(1).strip()
+            else:
+                top_line = text.strip().split('\n')[0].strip()
+                if top_line and not top_line.startswith('=') and not top_line.startswith('-'):
+                    title = top_line
 
     # Clean title from any leading bullets or markdown and standardize format
     title = clean_and_format_title(title)

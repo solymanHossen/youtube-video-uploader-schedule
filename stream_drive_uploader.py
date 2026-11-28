@@ -268,7 +268,7 @@ def stream_process_episode(youtube, ep_info: dict, state: dict, inventory_by_tit
 
     if not ep_info["video"]:
         print(f"[!] SKIPPING Episode {ep_num}: No video file found in Drive.")
-        return False
+        return True
 
     v_fid, v_fname = ep_info["video"]
     local_video_path = os.path.join(local_folder, v_fname)

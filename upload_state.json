@@ -1429,5 +1429,77 @@
     "status": "SCHEDULED",
     "verifiedLive": true,
     "url": "https://youtu.be/3TDsHVzZXd8"
+  },
+  "Episode_160": {
+    "videoId": "nJRsdYpBoKI",
+    "title": "Daily English Conversation Practice: The Masterclass of Strategic Serenity | Speak English Naturally",
+    "scheduledPublishAt": "2027-04-22T14:00:00Z",
+    "localScheduledTime": "2027-04-22 08:00 PM +06",
+    "status": "SCHEDULED",
+    "verifiedLive": true,
+    "url": "https://youtu.be/nJRsdYpBoKI"
+  },
+  "Episode_161": {
+    "videoId": "D4sIo8Ug_ek",
+    "title": "Daily English Conversation Practice: The Psychology of Ethical Persuasion | Speak English Naturally",
+    "scheduledPublishAt": "2027-04-23T14:00:00Z",
+    "localScheduledTime": "2027-04-23 08:00 PM +06",
+    "status": "SCHEDULED",
+    "verifiedLive": true,
+    "url": "https://youtu.be/D4sIo8Ug_ek"
+  },
+  "Episode_162": {
+    "videoId": "WoFMXSDMK44",
+    "title": "Daily English Conversation Practice: The Science of Spaced Repetition & Accelerated Learning",
+    "scheduledPublishAt": "2027-04-24T14:00:00Z",
+    "localScheduledTime": "2027-04-24 08:00 PM +06",
+    "status": "SCHEDULED",
+    "verifiedLive": true,
+    "url": "https://youtu.be/WoFMXSDMK44"
+  },
+  "Episode_163": {
+    "videoId": "iaLwFsALMBQ",
+    "title": "Daily English Conversation Practice: The Grand Masterclass of Universal Eloquence | Speak English",
+    "scheduledPublishAt": "2027-04-25T14:00:00Z",
+    "localScheduledTime": "2027-04-25 08:00 PM +06",
+    "status": "SCHEDULED",
+    "verifiedLive": true,
+    "url": "https://youtu.be/iaLwFsALMBQ"
+  },
+  "Episode_164": {
+    "videoId": "5lw5dWRKzWE",
+    "title": "Daily English Conversation Practice: The Architecture of Mental Models | Speak English Naturally",
+    "scheduledPublishAt": "2027-04-26T14:00:00Z",
+    "localScheduledTime": "2027-04-26 08:00 PM +06",
+    "status": "SCHEDULED",
+    "verifiedLive": true,
+    "url": "https://youtu.be/5lw5dWRKzWE"
+  },
+  "Episode_165": {
+    "videoId": "oaXE2158XMs",
+    "title": "Daily English Conversation Practice: The Psychology of Strategic Influence | Speak English Naturally",
+    "scheduledPublishAt": "2027-04-27T14:00:00Z",
+    "localScheduledTime": "2027-04-27 08:00 PM +06",
+    "status": "SCHEDULED",
+    "verifiedLive": true,
+    "url": "https://youtu.be/oaXE2158XMs"
+  },
+  "Episode_166": {
+    "videoId": "QN9eZ7gZ5uA",
+    "title": "Daily English Conversation Practice: The Power of Deep Work in an Age of Distraction | Speak English",
+    "scheduledPublishAt": "2027-04-28T14:00:00Z",
+    "localScheduledTime": "2027-04-28 08:00 PM +06",
+    "status": "SCHEDULED",
+    "verifiedLive": true,
+    "url": "https://youtu.be/QN9eZ7gZ5uA"
+  },
+  "Episode_167": {
+    "videoId": "1FvHyc2vOzI",
+    "title": "Daily English Conversation Practice: Cognitive Biases & Behavioral Economics | Speak Confidently",
+    "scheduledPublishAt": "2027-04-29T14:00:00Z",
+    "localScheduledTime": "2027-04-29 08:00 PM +06",
+    "status": "SCHEDULED",
+    "verifiedLive": true,
+    "url": "https://youtu.be/1FvHyc2vOzI"
   }
 }
