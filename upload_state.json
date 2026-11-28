@@ -1508,7 +1508,7 @@
     "scheduledPublishAt": "2027-04-30T14:00:00Z",
     "localScheduledTime": "2027-04-30 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-28T22:42:04.081359",
+    "verifiedLive": true,
     "url": "https://youtu.be/FZqX6o446zo"
   },
   "Episode_169": {
@@ -1517,7 +1517,7 @@
     "scheduledPublishAt": "2027-05-01T14:00:00Z",
     "localScheduledTime": "2027-05-01 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-28T22:46:43.052189",
+    "verifiedLive": true,
     "url": "https://youtu.be/psfqrty_Whw"
   },
   "Episode_170": {
@@ -1526,7 +1526,7 @@
     "scheduledPublishAt": "2027-05-02T14:00:00Z",
     "localScheduledTime": "2027-05-02 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-28T22:50:18.407599",
+    "verifiedLive": true,
     "url": "https://youtu.be/3XLmwNgEkpM"
   },
   "Episode_171": {
@@ -1535,7 +1535,7 @@
     "scheduledPublishAt": "2027-05-03T14:00:00Z",
     "localScheduledTime": "2027-05-03 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-28T22:54:10.855372",
+    "verifiedLive": true,
     "url": "https://youtu.be/5v61IEeFcLo"
   },
   "Episode_172": {
@@ -1544,7 +1544,7 @@
     "scheduledPublishAt": "2027-05-04T14:00:00Z",
     "localScheduledTime": "2027-05-04 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-28T22:58:15.399867",
+    "verifiedLive": true,
     "url": "https://youtu.be/4p6IAofWy7Q"
   },
   "Episode_173": {
@@ -1553,7 +1553,34 @@
     "scheduledPublishAt": "2027-05-05T14:00:00Z",
     "localScheduledTime": "2027-05-05 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-28T23:04:21.856043",
+    "verifiedLive": true,
     "url": "https://youtu.be/ywun6gkJA2Y"
+  },
+  "Episode_174": {
+    "videoId": "fNoAF7t5hO0",
+    "title": "Daily English Conversation Practice: The Art of Strategic Stoicism | Speak English Naturally",
+    "scheduledPublishAt": "2027-05-06T14:00:00Z",
+    "localScheduledTime": "2027-05-06 08:00 PM +06",
+    "status": "SCHEDULED",
+    "verifiedLive": true,
+    "url": "https://youtu.be/fNoAF7t5hO0"
+  },
+  "Episode_175": {
+    "videoId": "dSDc7UABvvE",
+    "title": "Daily English Conversation Practice: The Psychology of Flow & Optimal Experience | Speak Confidently",
+    "scheduledPublishAt": "2027-05-07T14:00:00Z",
+    "localScheduledTime": "2027-05-07 08:00 PM +06",
+    "status": "SCHEDULED",
+    "verifiedLive": true,
+    "url": "https://youtu.be/dSDc7UABvvE"
+  },
+  "Episode_176": {
+    "videoId": "5Hj50xd7TVA",
+    "title": "Daily English Conversation Practice: The Architecture of Antifragile Teams | Speak English Naturally",
+    "scheduledPublishAt": "2027-05-08T14:00:00Z",
+    "localScheduledTime": "2027-05-08 08:00 PM +06",
+    "status": "SCHEDULED",
+    "verifiedLive": true,
+    "url": "https://youtu.be/5Hj50xd7TVA"
   }
 }
