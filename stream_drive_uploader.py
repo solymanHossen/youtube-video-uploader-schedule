@@ -556,13 +556,18 @@ def main():
                 print("=" * 80 + "\n")
 
                 # Sleep in intervals with periodic countdown logs
-                while diff_sec > 0:
-                    sleep_chunk = min(diff_sec, 600)
+                total_sleep = diff_sec
+                start_sleep_time = time.time()
+                while (time.time() - start_sleep_time) < total_sleep:
+                    remaining = int(total_sleep - (time.time() - start_sleep_time))
+                    if remaining <= 0:
+                        break
+                    sleep_chunk = min(remaining, 600)
                     time.sleep(sleep_chunk)
-                    diff_sec = get_seconds_until_quota_reset()
-                    hours = diff_sec // 3600
-                    mins = (diff_sec % 3600) // 60
-                    if diff_sec > 60:
+                    rem_after = int(total_sleep - (time.time() - start_sleep_time))
+                    hours = rem_after // 3600
+                    mins = (rem_after % 3600) // 60
+                    if rem_after > 60:
                         print(f"[*] Quota countdown: {hours}h {mins}m remaining until automatic resume...")
 
                 print("\n[+] WAKING UP! Quota reset window reached. Re-authenticating and resuming uploads...")
