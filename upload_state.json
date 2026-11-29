@@ -1589,7 +1589,7 @@
     "scheduledPublishAt": "2027-05-09T14:00:00Z",
     "localScheduledTime": "2027-05-09 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-28T23:18:43.252514",
+    "verifiedLive": true,
     "url": "https://youtu.be/P7oclb110kM"
   },
   "Episode_178": {
@@ -1598,7 +1598,7 @@
     "scheduledPublishAt": "2027-05-10T14:00:00Z",
     "localScheduledTime": "2027-05-10 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-28T23:22:08.218441",
+    "verifiedLive": true,
     "url": "https://youtu.be/dkVU8Ba2Muw"
   },
   "Episode_179": {
@@ -1607,7 +1607,7 @@
     "scheduledPublishAt": "2027-05-11T14:00:00Z",
     "localScheduledTime": "2027-05-11 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-28T23:24:41.159675",
+    "verifiedLive": true,
     "url": "https://youtu.be/0aHzGRxy5Ss"
   },
   "Episode_180": {
@@ -1616,7 +1616,7 @@
     "scheduledPublishAt": "2027-05-12T14:00:00Z",
     "localScheduledTime": "2027-05-12 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-28T23:28:10.116578",
+    "verifiedLive": true,
     "url": "https://youtu.be/hUTGQlY-eR0"
   },
   "Episode_181": {
@@ -1625,7 +1625,7 @@
     "scheduledPublishAt": "2027-05-13T14:00:00Z",
     "localScheduledTime": "2027-05-13 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-28T23:32:31.172078",
+    "verifiedLive": true,
     "url": "https://youtu.be/uyWv2SVSjn4"
   },
   "Episode_182": {
@@ -1634,7 +1634,7 @@
     "scheduledPublishAt": "2027-05-14T14:00:00Z",
     "localScheduledTime": "2027-05-14 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-28T23:36:49.323780",
+    "verifiedLive": true,
     "url": "https://youtu.be/8FTo0cM2E44"
   },
   "Episode_183": {
@@ -1643,7 +1643,7 @@
     "scheduledPublishAt": "2027-05-15T14:00:00Z",
     "localScheduledTime": "2027-05-15 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-28T23:41:42.029394",
+    "verifiedLive": true,
     "url": "https://youtu.be/-LEEqdA1hYo"
   },
   "Episode_184": {
@@ -1652,7 +1652,7 @@
     "scheduledPublishAt": "2027-05-16T14:00:00Z",
     "localScheduledTime": "2027-05-16 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-28T23:45:38.275742",
+    "verifiedLive": true,
     "url": "https://youtu.be/JfIKySHTH5M"
   },
   "Episode_185": {
@@ -1661,7 +1661,7 @@
     "scheduledPublishAt": "2027-05-17T14:00:00Z",
     "localScheduledTime": "2027-05-17 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-28T23:50:52.160476",
+    "verifiedLive": true,
     "url": "https://youtu.be/x9tR_pS_AtQ"
   },
   "Episode_186": {
@@ -1670,7 +1670,7 @@
     "scheduledPublishAt": "2027-05-18T14:00:00Z",
     "localScheduledTime": "2027-05-18 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-28T23:55:08.580866",
+    "verifiedLive": true,
     "url": "https://youtu.be/7IhJkPmVBtA"
   },
   "Episode_187": {
@@ -1679,7 +1679,7 @@
     "scheduledPublishAt": "2027-05-19T14:00:00Z",
     "localScheduledTime": "2027-05-19 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-28T23:59:36.505390",
+    "verifiedLive": true,
     "url": "https://youtu.be/zBTxBtFUJhE"
   },
   "Episode_188": {
@@ -1688,7 +1688,7 @@
     "scheduledPublishAt": "2027-05-20T14:00:00Z",
     "localScheduledTime": "2027-05-20 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-29T00:04:30.696668",
+    "verifiedLive": true,
     "url": "https://youtu.be/l0GDQ1IivT0"
   },
   "Episode_189": {
@@ -1697,7 +1697,7 @@
     "scheduledPublishAt": "2027-05-21T14:00:00Z",
     "localScheduledTime": "2027-05-21 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-29T00:08:40.594751",
+    "verifiedLive": true,
     "url": "https://youtu.be/Ym1pohVbwA4"
   },
   "Episode_190": {
@@ -1706,7 +1706,7 @@
     "scheduledPublishAt": "2027-05-22T14:00:00Z",
     "localScheduledTime": "2027-05-22 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-29T00:11:49.778180",
+    "verifiedLive": true,
     "url": "https://youtu.be/4GYkXo8bY7o"
   },
   "Episode_191": {
@@ -1715,7 +1715,7 @@
     "scheduledPublishAt": "2027-05-23T14:00:00Z",
     "localScheduledTime": "2027-05-23 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-29T00:15:31.639710",
+    "verifiedLive": true,
     "url": "https://youtu.be/Y3Ap9yVVCRs"
   },
   "Episode_192": {
@@ -1724,7 +1724,7 @@
     "scheduledPublishAt": "2027-05-24T14:00:00Z",
     "localScheduledTime": "2027-05-24 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-29T00:20:18.834617",
+    "verifiedLive": true,
     "url": "https://youtu.be/I6PJ5x0Jf74"
   },
   "Episode_193": {
@@ -1733,7 +1733,7 @@
     "scheduledPublishAt": "2027-05-25T14:00:00Z",
     "localScheduledTime": "2027-05-25 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-29T00:24:53.241256",
+    "verifiedLive": true,
     "url": "https://youtu.be/7ada3vGRd5c"
   },
   "Episode_194": {
@@ -1742,7 +1742,7 @@
     "scheduledPublishAt": "2027-05-26T14:00:00Z",
     "localScheduledTime": "2027-05-26 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-29T00:28:31.526358",
+    "verifiedLive": true,
     "url": "https://youtu.be/4xhclbtgvKc"
   },
   "Episode_195": {
@@ -1751,7 +1751,7 @@
     "scheduledPublishAt": "2027-05-27T14:00:00Z",
     "localScheduledTime": "2027-05-27 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-29T00:32:20.161302",
+    "verifiedLive": true,
     "url": "https://youtu.be/29z64O56nGM"
   },
   "Episode_196": {
@@ -1760,7 +1760,7 @@
     "scheduledPublishAt": "2027-05-28T14:00:00Z",
     "localScheduledTime": "2027-05-28 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-29T00:36:24.271899",
+    "verifiedLive": true,
     "url": "https://youtu.be/6SwEoYJUUp4"
   },
   "Episode_197": {
@@ -1769,7 +1769,7 @@
     "scheduledPublishAt": "2027-05-29T14:00:00Z",
     "localScheduledTime": "2027-05-29 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-29T00:40:36.007375",
+    "verifiedLive": true,
     "url": "https://youtu.be/clnC4Ws5zLY"
   },
   "Episode_198": {
@@ -1778,7 +1778,7 @@
     "scheduledPublishAt": "2027-05-30T14:00:00Z",
     "localScheduledTime": "2027-05-30 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-29T00:44:40.894398",
+    "verifiedLive": true,
     "url": "https://youtu.be/B5KEUKh4o6Q"
   },
   "Episode_199": {
@@ -1787,7 +1787,7 @@
     "scheduledPublishAt": "2027-05-31T14:00:00Z",
     "localScheduledTime": "2027-05-31 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-29T00:48:26.088109",
+    "verifiedLive": true,
     "url": "https://youtu.be/FjJMXhSTXdY"
   },
   "Episode_200": {
@@ -1796,7 +1796,7 @@
     "scheduledPublishAt": "2027-06-01T14:00:00Z",
     "localScheduledTime": "2027-06-01 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-29T00:52:14.185090",
+    "verifiedLive": true,
     "url": "https://youtu.be/QxJ38eqSB1s"
   },
   "Episode_201": {
@@ -1805,7 +1805,7 @@
     "scheduledPublishAt": "2027-06-02T14:00:00Z",
     "localScheduledTime": "2027-06-02 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-29T00:55:49.447214",
+    "verifiedLive": true,
     "url": "https://youtu.be/_NDUnmY_gyc"
   },
   "Episode_202": {
@@ -1814,7 +1814,7 @@
     "scheduledPublishAt": "2027-06-03T14:00:00Z",
     "localScheduledTime": "2027-06-03 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-29T00:59:24.029107",
+    "verifiedLive": true,
     "url": "https://youtu.be/Zf3QdKJxwHk"
   },
   "Episode_203": {
@@ -1823,7 +1823,7 @@
     "scheduledPublishAt": "2027-06-04T14:00:00Z",
     "localScheduledTime": "2027-06-04 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-29T01:02:59.147105",
+    "verifiedLive": true,
     "url": "https://youtu.be/-CZjDARjMO8"
   },
   "Episode_204": {
@@ -1832,7 +1832,7 @@
     "scheduledPublishAt": "2027-06-05T14:00:00Z",
     "localScheduledTime": "2027-06-05 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-29T01:06:17.610962",
+    "verifiedLive": true,
     "url": "https://youtu.be/8eQMjy6tcPs"
   },
   "Episode_205": {
@@ -1841,7 +1841,7 @@
     "scheduledPublishAt": "2027-06-06T14:00:00Z",
     "localScheduledTime": "2027-06-06 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-29T01:10:01.244460",
+    "verifiedLive": true,
     "url": "https://youtu.be/cR1knsPhpGo"
   },
   "Episode_206": {
@@ -1859,7 +1859,7 @@
     "scheduledPublishAt": "2027-06-08T14:00:00Z",
     "localScheduledTime": "2027-06-08 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-29T01:13:11.158522",
+    "verifiedLive": true,
     "url": "https://youtu.be/Ynu-C-EzvaM"
   },
   "Episode_208": {
@@ -1868,7 +1868,7 @@
     "scheduledPublishAt": "2027-06-09T14:00:00Z",
     "localScheduledTime": "2027-06-09 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-29T01:16:50.850423",
+    "verifiedLive": true,
     "url": "https://youtu.be/5u9UzHb3sTQ"
   },
   "Episode_209": {
@@ -1877,7 +1877,7 @@
     "scheduledPublishAt": "2027-06-10T14:00:00Z",
     "localScheduledTime": "2027-06-10 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-29T01:20:29.879911",
+    "verifiedLive": true,
     "url": "https://youtu.be/Ts76g6XGCHU"
   },
   "Episode_210": {
@@ -1886,7 +1886,7 @@
     "scheduledPublishAt": "2027-06-11T14:00:00Z",
     "localScheduledTime": "2027-06-11 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-29T01:23:39.161977",
+    "verifiedLive": true,
     "url": "https://youtu.be/PRglZ749Ud4"
   },
   "Episode_211": {
@@ -1895,7 +1895,7 @@
     "scheduledPublishAt": "2027-06-12T14:00:00Z",
     "localScheduledTime": "2027-06-12 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-29T01:26:56.319105",
+    "verifiedLive": true,
     "url": "https://youtu.be/rx66lIewG-Q"
   },
   "Episode_212": {
@@ -1904,7 +1904,7 @@
     "scheduledPublishAt": "2027-06-13T14:00:00Z",
     "localScheduledTime": "2027-06-13 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-29T01:30:11.920783",
+    "verifiedLive": true,
     "url": "https://youtu.be/ZgreUgXjNvE"
   },
   "Episode_213": {
@@ -1913,7 +1913,7 @@
     "scheduledPublishAt": "2027-06-14T14:00:00Z",
     "localScheduledTime": "2027-06-14 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-29T01:33:32.927276",
+    "verifiedLive": true,
     "url": "https://youtu.be/mBu4bMjzFxM"
   },
   "Episode_214": {
@@ -1922,7 +1922,7 @@
     "scheduledPublishAt": "2027-06-15T14:00:00Z",
     "localScheduledTime": "2027-06-15 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-29T01:36:56.967375",
+    "verifiedLive": true,
     "url": "https://youtu.be/83HEVE_O5vg"
   },
   "Episode_215": {
@@ -1931,7 +1931,7 @@
     "scheduledPublishAt": "2027-06-16T14:00:00Z",
     "localScheduledTime": "2027-06-16 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-29T01:40:06.007624",
+    "verifiedLive": true,
     "url": "https://youtu.be/Av2N0fWWJks"
   },
   "Episode_216": {
@@ -1940,7 +1940,7 @@
     "scheduledPublishAt": "2027-06-17T14:00:00Z",
     "localScheduledTime": "2027-06-17 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-29T01:43:18.045892",
+    "verifiedLive": true,
     "url": "https://youtu.be/QBmRQBFqHhA"
   },
   "Episode_217": {
@@ -1949,7 +1949,7 @@
     "scheduledPublishAt": "2027-06-18T14:00:00Z",
     "localScheduledTime": "2027-06-18 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-29T01:46:51.093891",
+    "verifiedLive": true,
     "url": "https://youtu.be/youtD4Ie5g4"
   },
   "Episode_218": {
@@ -1958,7 +1958,7 @@
     "scheduledPublishAt": "2027-06-19T14:00:00Z",
     "localScheduledTime": "2027-06-19 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-29T01:49:55.557610",
+    "verifiedLive": true,
     "url": "https://youtu.be/zJ7aqZAI76Y"
   },
   "Episode_219": {
@@ -1967,7 +1967,7 @@
     "scheduledPublishAt": "2027-06-20T14:00:00Z",
     "localScheduledTime": "2027-06-20 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-29T01:53:02.822065",
+    "verifiedLive": true,
     "url": "https://youtu.be/QqvuKQ1hgOg"
   },
   "Episode_220": {
@@ -1985,7 +1985,7 @@
     "scheduledPublishAt": "2027-06-22T14:00:00Z",
     "localScheduledTime": "2027-06-22 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-29T01:55:55.631553",
+    "verifiedLive": true,
     "url": "https://youtu.be/kLHOE14V9MA"
   },
   "Episode_222": {
@@ -1994,7 +1994,7 @@
     "scheduledPublishAt": "2027-06-23T14:00:00Z",
     "localScheduledTime": "2027-06-23 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-29T01:58:10.753343",
+    "verifiedLive": true,
     "url": "https://youtu.be/ZPxeEpnPeqs"
   },
   "Episode_223": {
@@ -2003,7 +2003,7 @@
     "scheduledPublishAt": "2027-06-24T14:00:00Z",
     "localScheduledTime": "2027-06-24 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-29T02:01:09.284677",
+    "verifiedLive": true,
     "url": "https://youtu.be/mSepnwrf6tk"
   },
   "Episode_224": {
@@ -2012,7 +2012,7 @@
     "scheduledPublishAt": "2027-06-25T14:00:00Z",
     "localScheduledTime": "2027-06-25 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-29T02:04:25.190367",
+    "verifiedLive": true,
     "url": "https://youtu.be/TnRPpvI36u8"
   },
   "Episode_225": {
@@ -2021,7 +2021,7 @@
     "scheduledPublishAt": "2027-06-26T14:00:00Z",
     "localScheduledTime": "2027-06-26 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-29T02:07:54.335658",
+    "verifiedLive": true,
     "url": "https://youtu.be/T7NRWZY4vMs"
   },
   "Episode_226": {
@@ -2030,7 +2030,7 @@
     "scheduledPublishAt": "2027-06-27T14:00:00Z",
     "localScheduledTime": "2027-06-27 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-29T02:11:06.368317",
+    "verifiedLive": true,
     "url": "https://youtu.be/F7qbFedn0ow"
   },
   "Episode_227": {
@@ -2039,7 +2039,7 @@
     "scheduledPublishAt": "2027-06-28T14:00:00Z",
     "localScheduledTime": "2027-06-28 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-29T02:13:57.402912",
+    "verifiedLive": true,
     "url": "https://youtu.be/MiUwCs597Ug"
   },
   "Episode_228": {
@@ -2048,7 +2048,7 @@
     "scheduledPublishAt": "2027-06-29T14:00:00Z",
     "localScheduledTime": "2027-06-29 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-29T02:17:26.821152",
+    "verifiedLive": true,
     "url": "https://youtu.be/iZDousjVZKQ"
   },
   "Episode_229": {
@@ -2057,7 +2057,7 @@
     "scheduledPublishAt": "2027-06-30T14:00:00Z",
     "localScheduledTime": "2027-06-30 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-29T02:20:44.001161",
+    "verifiedLive": true,
     "url": "https://youtu.be/kwWoNYNlQ8M"
   },
   "Episode_230": {
@@ -2066,7 +2066,7 @@
     "scheduledPublishAt": "2027-07-01T14:00:00Z",
     "localScheduledTime": "2027-07-01 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-29T02:24:17.384018",
+    "verifiedLive": true,
     "url": "https://youtu.be/NAhIjGiXsWo"
   },
   "Episode_231": {
@@ -2075,7 +2075,7 @@
     "scheduledPublishAt": "2027-07-02T14:00:00Z",
     "localScheduledTime": "2027-07-02 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-29T02:27:18.559236",
+    "verifiedLive": true,
     "url": "https://youtu.be/f5WlAsEiwCI"
   },
   "Episode_232": {
@@ -2084,7 +2084,7 @@
     "scheduledPublishAt": "2027-07-03T14:00:00Z",
     "localScheduledTime": "2027-07-03 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-29T02:30:38.896750",
+    "verifiedLive": true,
     "url": "https://youtu.be/mhUnaXKA-Vg"
   },
   "Episode_233": {
@@ -2093,7 +2093,7 @@
     "scheduledPublishAt": "2027-07-04T14:00:00Z",
     "localScheduledTime": "2027-07-04 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-29T02:34:15.645297",
+    "verifiedLive": true,
     "url": "https://youtu.be/rc_hSrFANPI"
   },
   "Episode_234": {
@@ -2102,7 +2102,7 @@
     "scheduledPublishAt": "2027-07-05T14:00:00Z",
     "localScheduledTime": "2027-07-05 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-29T02:37:29.444030",
+    "verifiedLive": true,
     "url": "https://youtu.be/Xho0gN_EIbo"
   },
   "Episode_235": {
@@ -2111,7 +2111,7 @@
     "scheduledPublishAt": "2027-07-06T14:00:00Z",
     "localScheduledTime": "2027-07-06 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-29T02:40:36.713904",
+    "verifiedLive": true,
     "url": "https://youtu.be/8mgMx5FQjNw"
   },
   "Episode_236": {
@@ -2120,7 +2120,7 @@
     "scheduledPublishAt": "2027-07-07T14:00:00Z",
     "localScheduledTime": "2027-07-07 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-29T02:43:00.033756",
+    "verifiedLive": true,
     "url": "https://youtu.be/BTsV4qJNUpE"
   },
   "Episode_237": {
@@ -2129,7 +2129,7 @@
     "scheduledPublishAt": "2027-07-08T14:00:00Z",
     "localScheduledTime": "2027-07-08 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-29T02:45:05.262158",
+    "verifiedLive": true,
     "url": "https://youtu.be/bt-ovkBxIMM"
   },
   "Episode_238": {
@@ -2138,7 +2138,7 @@
     "scheduledPublishAt": "2027-07-09T14:00:00Z",
     "localScheduledTime": "2027-07-09 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-29T02:47:36.614522",
+    "verifiedLive": true,
     "url": "https://youtu.be/R0uf5yxv1E0"
   },
   "Episode_239": {
@@ -2147,7 +2147,7 @@
     "scheduledPublishAt": "2027-07-10T14:00:00Z",
     "localScheduledTime": "2027-07-10 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-29T02:50:40.073182",
+    "verifiedLive": true,
     "url": "https://youtu.be/GCkYQ2bv8Ow"
   },
   "Episode_240": {
@@ -2156,7 +2156,7 @@
     "scheduledPublishAt": "2027-07-11T14:00:00Z",
     "localScheduledTime": "2027-07-11 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-29T02:53:48.849185",
+    "verifiedLive": true,
     "url": "https://youtu.be/tNncIlWESMw"
   },
   "Episode_241": {
@@ -2165,7 +2165,7 @@
     "scheduledPublishAt": "2027-07-12T14:00:00Z",
     "localScheduledTime": "2027-07-12 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-29T02:57:03.891004",
+    "verifiedLive": true,
     "url": "https://youtu.be/2zyqA3KXeR4"
   },
   "Episode_242": {
@@ -2174,7 +2174,7 @@
     "scheduledPublishAt": "2027-07-13T14:00:00Z",
     "localScheduledTime": "2027-07-13 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-29T03:00:11.558304",
+    "verifiedLive": true,
     "url": "https://youtu.be/s-RzpLw-7yg"
   },
   "Episode_243": {
@@ -2183,7 +2183,7 @@
     "scheduledPublishAt": "2027-07-14T14:00:00Z",
     "localScheduledTime": "2027-07-14 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-29T03:03:33.974519",
+    "verifiedLive": true,
     "url": "https://youtu.be/IFEw8Ypar0I"
   },
   "Episode_244": {
@@ -2192,7 +2192,7 @@
     "scheduledPublishAt": "2027-07-15T14:00:00Z",
     "localScheduledTime": "2027-07-15 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-29T03:06:40.011190",
+    "verifiedLive": true,
     "url": "https://youtu.be/VIqYFUH8HH0"
   },
   "Episode_245": {
@@ -2201,7 +2201,7 @@
     "scheduledPublishAt": "2027-07-16T14:00:00Z",
     "localScheduledTime": "2027-07-16 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-29T03:09:55.049645",
+    "verifiedLive": true,
     "url": "https://youtu.be/XKbc9AjHGFg"
   },
   "Episode_246": {
@@ -2210,7 +2210,7 @@
     "scheduledPublishAt": "2027-07-17T14:00:00Z",
     "localScheduledTime": "2027-07-17 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-29T03:13:06.482005",
+    "verifiedLive": true,
     "url": "https://youtu.be/3dz2R_bCbTg"
   },
   "Episode_247": {
@@ -2219,7 +2219,7 @@
     "scheduledPublishAt": "2027-07-18T14:00:00Z",
     "localScheduledTime": "2027-07-18 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-29T03:16:00.896681",
+    "verifiedLive": true,
     "url": "https://youtu.be/uVUsLUUqI_4"
   },
   "Episode_248": {
@@ -2228,7 +2228,7 @@
     "scheduledPublishAt": "2027-07-19T14:00:00Z",
     "localScheduledTime": "2027-07-19 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-29T03:19:06.371623",
+    "verifiedLive": true,
     "url": "https://youtu.be/BFHeDlUOEmI"
   },
   "Episode_249": {
@@ -2237,7 +2237,7 @@
     "scheduledPublishAt": "2027-07-20T14:00:00Z",
     "localScheduledTime": "2027-07-20 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-29T03:22:07.216552",
+    "verifiedLive": true,
     "url": "https://youtu.be/Ulce1TEgNls"
   },
   "Episode_250": {
@@ -2246,7 +2246,7 @@
     "scheduledPublishAt": "2027-07-21T14:00:00Z",
     "localScheduledTime": "2027-07-21 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-29T03:25:10.239992",
+    "verifiedLive": true,
     "url": "https://youtu.be/d1nYajdqvNI"
   },
   "Episode_251": {
@@ -2255,7 +2255,7 @@
     "scheduledPublishAt": "2027-07-22T14:00:00Z",
     "localScheduledTime": "2027-07-22 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-29T03:27:54.959596",
+    "verifiedLive": true,
     "url": "https://youtu.be/CrYzVpNmOhY"
   },
   "Episode_252": {
@@ -2264,7 +2264,7 @@
     "scheduledPublishAt": "2027-07-23T14:00:00Z",
     "localScheduledTime": "2027-07-23 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-29T03:30:05.904963",
+    "verifiedLive": true,
     "url": "https://youtu.be/u2cuTaRBhV0"
   },
   "Episode_253": {
@@ -2273,7 +2273,7 @@
     "scheduledPublishAt": "2027-07-24T14:00:00Z",
     "localScheduledTime": "2027-07-24 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-29T03:32:34.736307",
+    "verifiedLive": true,
     "url": "https://youtu.be/Y8ac_1nGXbo"
   },
   "Episode_254": {
@@ -2282,7 +2282,7 @@
     "scheduledPublishAt": "2027-07-25T14:00:00Z",
     "localScheduledTime": "2027-07-25 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-29T03:35:30.528254",
+    "verifiedLive": true,
     "url": "https://youtu.be/l0zo30fmj1U"
   },
   "Episode_255": {
@@ -2291,7 +2291,52 @@
     "scheduledPublishAt": "2027-07-26T14:00:00Z",
     "localScheduledTime": "2027-07-26 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-29T03:38:39.908999",
+    "verifiedLive": true,
     "url": "https://youtu.be/KR9gLhq5nSE"
+  },
+  "Episode_256": {
+    "videoId": "AqUE4hoM9tY",
+    "title": "Daily English Conversation Practice: The Architecture of Consilience & The Grand Synthesis",
+    "scheduledPublishAt": "2027-07-27T14:00:00Z",
+    "localScheduledTime": "2027-07-27 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-29T12:07:41.239443",
+    "url": "https://youtu.be/AqUE4hoM9tY"
+  },
+  "Episode_257": {
+    "videoId": "pNdg6ABYaTc",
+    "title": "Daily English Conversation Practice: The Reducing Valve of Mind | Speak English Naturally",
+    "scheduledPublishAt": "2027-07-28T14:00:00Z",
+    "localScheduledTime": "2027-07-28 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-29T12:10:05.742953",
+    "url": "https://youtu.be/pNdg6ABYaTc"
+  },
+  "Episode_258": {
+    "videoId": "sehmNYp_5OU",
+    "title": "Daily English Conversation Practice: The Anatomy of Power & Moral Hybris | Speak English Naturally",
+    "scheduledPublishAt": "2027-07-29T14:00:00Z",
+    "localScheduledTime": "2027-07-29 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-29T12:12:48.941300",
+    "url": "https://youtu.be/sehmNYp_5OU"
+  },
+  "Episode_259": {
+    "videoId": "M3mMjRLStFc",
+    "title": "Daily English Conversation Practice: The Pattern That Connects | Speak English Naturally",
+    "scheduledPublishAt": "2027-07-30T14:00:00Z",
+    "localScheduledTime": "2027-07-30 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-29T12:15:25.404402",
+    "url": "https://youtu.be/M3mMjRLStFc"
+  },
+  "Episode_260": {
+    "videoId": "uPN2uOUztZ4",
+    "title": "Daily English Conversation Practice: The Art of Self-Reliance & The Sovereign Voice | Speak English",
+    "scheduledPublishAt": "2027-07-31T14:00:00Z",
+    "localScheduledTime": "2027-07-31 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-11-29T12:18:56.846375",
+    "url": "https://youtu.be/uPN2uOUztZ4"
   }
 }
