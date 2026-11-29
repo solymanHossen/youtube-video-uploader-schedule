@@ -56,6 +56,9 @@ def get_drive_service():
     if os.path.exists(TOKEN_FILE):
         try:
             creds = Credentials.from_authorized_user_file(TOKEN_FILE, SCOPES)
+            if creds and not creds.valid and creds.expired and creds.refresh_token:
+                from google.auth.transport.requests import Request
+                creds.refresh(Request())
             if creds and creds.valid:
                 return build('drive', 'v3', credentials=creds)
         except Exception:
@@ -170,7 +173,13 @@ def fetch_live_channel_inventory(youtube):
 
 
 def parse_drive_catalog(log_path=TASK_LOG_PATH):
-    """Parses task-324.log to retrieve full folder-to-file mapping for all episodes."""
+    """Parses drive_catalog.json if available, or task-324.log to retrieve full folder-to-file mapping for all episodes."""
+    catalog_json_path = os.path.join(os.path.dirname(__file__), "drive_catalog.json")
+    if os.path.exists(catalog_json_path):
+        with open(catalog_json_path, "r", encoding="utf-8") as f:
+            raw = json.load(f)
+            return {int(k): v for k, v in raw.items()}
+
     if not os.path.exists(log_path):
         raise FileNotFoundError(f"Drive log not found at: {log_path}")
 
@@ -412,7 +421,7 @@ def get_seconds_until_quota_reset():
 def main():
     parser = argparse.ArgumentParser(description="Stream download from Google Drive and upload to YouTube with Zero-Duplicate Guarantee")
     parser.add_argument("--start", type=int, default=1, help="Starting episode number")
-    parser.add_argument("--end", type=int, default=296, help="Ending episode number")
+    parser.add_argument("--end", type=int, default=303, help="Ending episode number")
     parser.add_argument("--episodes", type=str, default="", help="Comma-separated list of specific episodes (e.g. 7,8,9,10,11,12,13)")
     parser.add_argument("--limit", type=int, default=0, help="Max number of episodes to upload in this run (0 for all)")
     parser.add_argument("--dry-run", action="store_true", help="Preview schedule and asset checklist without downloading or uploading")
