@@ -2363,7 +2363,7 @@
     "scheduledPublishAt": "2027-08-03T14:00:00Z",
     "localScheduledTime": "2027-08-03 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-30T22:36:39.327635",
+    "verifiedLive": true,
     "url": "https://youtu.be/leuoAV7oN3o"
   },
   "Episode_264": {
@@ -2372,7 +2372,7 @@
     "scheduledPublishAt": "2027-08-04T14:00:00Z",
     "localScheduledTime": "2027-08-04 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-30T22:40:57.181645",
+    "verifiedLive": true,
     "url": "https://youtu.be/xdeBY3efnaU"
   },
   "Episode_265": {
@@ -2381,7 +2381,7 @@
     "scheduledPublishAt": "2027-08-05T14:00:00Z",
     "localScheduledTime": "2027-08-05 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-30T22:45:00.594252",
+    "verifiedLive": true,
     "url": "https://youtu.be/NKi_kLhI2u0"
   },
   "Episode_266": {
@@ -2390,7 +2390,7 @@
     "scheduledPublishAt": "2027-08-06T14:00:00Z",
     "localScheduledTime": "2027-08-06 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-30T22:49:20.411835",
+    "verifiedLive": true,
     "url": "https://youtu.be/Ivz_Az2kQQo"
   },
   "Episode_267": {
@@ -2399,7 +2399,7 @@
     "scheduledPublishAt": "2027-08-07T14:00:00Z",
     "localScheduledTime": "2027-08-07 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-30T22:55:25.775095",
+    "verifiedLive": true,
     "url": "https://youtu.be/3dLoY6iWLV4"
   },
   "Episode_268": {
@@ -2408,7 +2408,7 @@
     "scheduledPublishAt": "2027-08-08T14:00:00Z",
     "localScheduledTime": "2027-08-08 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-30T23:02:05.671745",
+    "verifiedLive": true,
     "url": "https://youtu.be/mIWFZJitiaA"
   },
   "Episode_269": {
@@ -2417,7 +2417,7 @@
     "scheduledPublishAt": "2027-08-09T14:00:00Z",
     "localScheduledTime": "2027-08-09 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-30T23:09:12.355695",
+    "verifiedLive": true,
     "url": "https://youtu.be/Ot8LpS7v6bI"
   },
   "Episode_273": {
@@ -2426,7 +2426,7 @@
     "scheduledPublishAt": "2027-08-13T14:00:00Z",
     "localScheduledTime": "2027-08-13 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-30T23:16:35.766376",
+    "verifiedLive": true,
     "url": "https://youtu.be/PauATFVAX8M"
   },
   "Episode_274": {
@@ -2435,7 +2435,7 @@
     "scheduledPublishAt": "2027-08-14T14:00:00Z",
     "localScheduledTime": "2027-08-14 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-30T23:23:15.699326",
+    "verifiedLive": true,
     "url": "https://youtu.be/qU01jUEs-dQ"
   },
   "Episode_275": {
@@ -2444,7 +2444,7 @@
     "scheduledPublishAt": "2027-08-15T14:00:00Z",
     "localScheduledTime": "2027-08-15 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-30T23:29:50.977313",
+    "verifiedLive": true,
     "url": "https://youtu.be/tWeA1cnKVPA"
   },
   "Episode_276": {
@@ -2453,7 +2453,7 @@
     "scheduledPublishAt": "2027-08-16T14:00:00Z",
     "localScheduledTime": "2027-08-16 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-30T23:36:39.114918",
+    "verifiedLive": true,
     "url": "https://youtu.be/fVn-BxqDJ7g"
   },
   "Episode_277": {
@@ -2462,7 +2462,7 @@
     "scheduledPublishAt": "2027-08-17T14:00:00Z",
     "localScheduledTime": "2027-08-17 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-30T23:43:07.484953",
+    "verifiedLive": true,
     "url": "https://youtu.be/H45hdIov1yw"
   },
   "Episode_278": {
@@ -2471,7 +2471,7 @@
     "scheduledPublishAt": "2027-08-18T14:00:00Z",
     "localScheduledTime": "2027-08-18 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-30T23:50:27.138734",
+    "verifiedLive": true,
     "url": "https://youtu.be/7WOQ6S1rTjw"
   },
   "Episode_279": {
@@ -2480,7 +2480,7 @@
     "scheduledPublishAt": "2027-08-19T14:00:00Z",
     "localScheduledTime": "2027-08-19 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-11-30T23:56:30.349680",
+    "verifiedLive": true,
     "url": "https://youtu.be/9tIBFNS_soU"
   },
   "Episode_280": {
@@ -2489,7 +2489,7 @@
     "scheduledPublishAt": "2027-08-20T14:00:00Z",
     "localScheduledTime": "2027-08-20 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-12-01T00:02:02.100396",
+    "verifiedLive": true,
     "url": "https://youtu.be/BPtZNK5gQq0"
   },
   "Episode_281": {
@@ -2498,7 +2498,169 @@
     "scheduledPublishAt": "2027-08-21T14:00:00Z",
     "localScheduledTime": "2027-08-21 08:00 PM +06",
     "status": "SCHEDULED",
-    "uploadedAt": "2026-12-01T00:08:25.997345",
+    "verifiedLive": true,
     "url": "https://youtu.be/BGUXoMjy9_I"
+  },
+  "Episode_283": {
+    "videoId": "CaY3HUjOTf8",
+    "title": "Daily English Conversation Practice: Grand Finale Block 22 | Speak English Naturally",
+    "scheduledPublishAt": "2027-08-23T14:00:00Z",
+    "localScheduledTime": "2027-08-23 08:00 PM +06",
+    "status": "SCHEDULED",
+    "verifiedLive": true,
+    "url": "https://youtu.be/CaY3HUjOTf8"
+  },
+  "Episode_284": {
+    "videoId": "0ooSF8LwFmk",
+    "title": "Daily English Conversation Practice: Democracy in America | Speak English Naturally",
+    "scheduledPublishAt": "2027-08-24T14:00:00Z",
+    "localScheduledTime": "2027-08-24 08:00 PM +06",
+    "status": "SCHEDULED",
+    "verifiedLive": true,
+    "url": "https://youtu.be/0ooSF8LwFmk"
+  },
+  "Episode_286": {
+    "videoId": "dOIJ-Uq9tsc",
+    "title": "Daily English Conversation Practice: The Conquest of Happiness | Speak English Naturally",
+    "scheduledPublishAt": "2027-08-26T14:00:00Z",
+    "localScheduledTime": "2027-08-26 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-12-01T21:55:37.846337",
+    "url": "https://youtu.be/dOIJ-Uq9tsc"
+  },
+  "Episode_288": {
+    "videoId": "nERBKhQqiv0",
+    "title": "Daily English Conversation Practice: Ethics | Speak English Naturally",
+    "scheduledPublishAt": "2027-08-28T14:00:00Z",
+    "localScheduledTime": "2027-08-28 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-12-01T21:59:54.001483",
+    "url": "https://youtu.be/nERBKhQqiv0"
+  },
+  "Episode_289": {
+    "videoId": "54S-O44ipKQ",
+    "title": "Daily English Conversation Practice: Democracy and Social Ethics | Speak English Naturally",
+    "scheduledPublishAt": "2027-08-29T14:00:00Z",
+    "localScheduledTime": "2027-08-29 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-12-01T22:04:10.802844",
+    "url": "https://youtu.be/54S-O44ipKQ"
+  },
+  "Episode_291": {
+    "videoId": "dWqFA7wW65Y",
+    "title": "Daily English Conversation Practice: A Vindication of the Rights of Woman | Speak English Naturally",
+    "scheduledPublishAt": "2027-08-31T14:00:00Z",
+    "localScheduledTime": "2027-08-31 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-12-01T22:07:57.822512",
+    "url": "https://youtu.be/dWqFA7wW65Y"
+  },
+  "Episode_292": {
+    "videoId": "b7eBmaWSw7g",
+    "title": "Daily English Conversation Practice: Essays | Speak English Naturally",
+    "scheduledPublishAt": "2027-09-01T14:00:00Z",
+    "localScheduledTime": "2027-09-01 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-12-01T22:12:24.507853",
+    "url": "https://youtu.be/b7eBmaWSw7g"
+  },
+  "Episode_293": {
+    "videoId": "v9SMM6YtsxQ",
+    "title": "Daily English Conversation Practice: Grand Finale Block 23 | Speak English Naturally",
+    "scheduledPublishAt": "2027-09-02T14:00:00Z",
+    "localScheduledTime": "2027-09-02 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-12-01T22:17:10.033848",
+    "url": "https://youtu.be/v9SMM6YtsxQ"
+  },
+  "Episode_294": {
+    "videoId": "Xpy-4JKD3Zg",
+    "title": "Daily English Conversation Practice: Thus Spoke Zarathustra | Speak English Naturally",
+    "scheduledPublishAt": "2027-09-03T14:00:00Z",
+    "localScheduledTime": "2027-09-03 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-12-01T22:20:46.820279",
+    "url": "https://youtu.be/Xpy-4JKD3Zg"
+  },
+  "Episode_295": {
+    "videoId": "bk4PaLRFlXQ",
+    "title": "Daily English Conversation Practice: Man's Search for Meaning | Speak English Naturally",
+    "scheduledPublishAt": "2027-09-04T14:00:00Z",
+    "localScheduledTime": "2027-09-04 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-12-01T22:25:41.538016",
+    "url": "https://youtu.be/bk4PaLRFlXQ"
+  },
+  "Episode_296": {
+    "videoId": "gvdSdbGvOK4",
+    "title": "Daily English Conversation Practice: The Myth of Sisyphus | Speak English Naturally",
+    "scheduledPublishAt": "2027-09-05T14:00:00Z",
+    "localScheduledTime": "2027-09-05 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-12-01T22:29:28.994676",
+    "url": "https://youtu.be/gvdSdbGvOK4"
+  },
+  "Episode_297": {
+    "videoId": "xizTvRfsEc8",
+    "title": "Daily English Conversation Practice: Fear and Trembling | Speak English Naturally",
+    "scheduledPublishAt": "2027-09-06T14:00:00Z",
+    "localScheduledTime": "2027-09-06 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-12-01T22:33:13.642196",
+    "url": "https://youtu.be/xizTvRfsEc8"
+  },
+  "Episode_298": {
+    "videoId": "FNlcqbBEkqM",
+    "title": "Daily English Conversation Practice: Existentialism is a Humanism | Speak English Naturally",
+    "scheduledPublishAt": "2027-09-07T14:00:00Z",
+    "localScheduledTime": "2027-09-07 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-12-01T22:36:37.423125",
+    "url": "https://youtu.be/FNlcqbBEkqM"
+  },
+  "Episode_299": {
+    "videoId": "UkfNoQnSNAA",
+    "title": "Daily English Conversation Practice: Meditations | Speak English Naturally",
+    "scheduledPublishAt": "2027-09-08T14:00:00Z",
+    "localScheduledTime": "2027-09-08 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-12-01T22:40:46.251561",
+    "url": "https://youtu.be/UkfNoQnSNAA"
+  },
+  "Episode_300": {
+    "videoId": "HRUKS0BlyTc",
+    "title": "Daily English Conversation Practice: Self-Reliance | Speak English Naturally",
+    "scheduledPublishAt": "2027-09-09T14:00:00Z",
+    "localScheduledTime": "2027-09-09 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-12-01T22:45:13.825166",
+    "url": "https://youtu.be/HRUKS0BlyTc"
+  },
+  "Episode_301": {
+    "videoId": "imWdhPfmMMk",
+    "title": "Daily English Conversation Practice: Walden | Speak English Naturally",
+    "scheduledPublishAt": "2027-09-10T14:00:00Z",
+    "localScheduledTime": "2027-09-10 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-12-01T22:49:33.103997",
+    "url": "https://youtu.be/imWdhPfmMMk"
+  },
+  "Episode_302": {
+    "videoId": "e2g7ZVhT8fs",
+    "title": "Daily English Conversation Practice: I and Thou | Speak English Naturally",
+    "scheduledPublishAt": "2027-09-11T14:00:00Z",
+    "localScheduledTime": "2027-09-11 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-12-01T22:54:37.838332",
+    "url": "https://youtu.be/e2g7ZVhT8fs"
+  },
+  "Episode_303": {
+    "videoId": "sAwQcx1Hk6U",
+    "title": "Daily English Conversation Practice: Grand Finale Block 24 | Speak English Naturally",
+    "scheduledPublishAt": "2027-09-12T14:00:00Z",
+    "localScheduledTime": "2027-09-12 08:00 PM +06",
+    "status": "SCHEDULED",
+    "uploadedAt": "2026-12-01T22:59:07.072318",
+    "url": "https://youtu.be/sAwQcx1Hk6U"
   }
 }
